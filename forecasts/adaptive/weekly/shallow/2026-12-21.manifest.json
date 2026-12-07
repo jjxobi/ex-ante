@@ -1,0 +1,28 @@
+{
+  "file": "forecasts/adaptive/weekly/shallow/2026-12-21.json",
+  "sha256": "19b2ff936c4b1340bb4c93f8cb972c89add73560d3f9fbae12fdff146629fb61",
+  "window_start_utc": "2026-12-21T00:00:00Z",
+  "window_end_utc": "2026-12-28T00:00:00Z",
+  "model": "adaptive",
+  "stratum": "shallow",
+  "published_at_utc": "2026-12-07T03:04:19Z",
+  "anchors": {
+    "commit": {
+      "sha": "56617f50c578067fb57a92f128eca8dde5fb578d",
+      "note": "the weaker of the two anchors per D10: both the author date and the committer date are fields the committer sets, so this is a cheap first check, never proof on its own."
+    },
+    "ci_run": {
+      "present": true,
+      "run_id": "47739651502",
+      "run_attempt": "1",
+      "workflow": "forecast",
+      "repository": "jjxobi/ex-ante",
+      "run_url": "https://github.com/jjxobi/ex-ante/actions/runs/47739651502",
+      "note": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
+    }
+  },
+  "horizon": "weekly",
+  "model_version": "adaptive-v1",
+  "input_catalogue_hash": "b71659d9fa9d650e935c8d0421263a46c2a989aa046d446786614d0c3ffb913b",
+  "grid_hash": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44"
+}
