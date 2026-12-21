@@ -1,28 +1,28 @@
 {
   "file": "forecasts/baseline/weekly/shallow/2026-12-28.json",
-  "sha256": "2f282d9bf83e608a8bde97d76f5c43c21210a0bc5487f0820826f8fd9d72da79",
+  "sha256": "004b9583fadf358468b58d826f5c593ec0087a64dda4b176721f9af669123178",
   "window_start_utc": "2026-12-28T00:00:00Z",
   "window_end_utc": "2027-01-04T00:00:00Z",
   "model": "baseline",
   "stratum": "shallow",
-  "published_at_utc": "2026-12-20T00:33:40Z",
+  "published_at_utc": "2026-12-21T00:57:30Z",
   "anchors": {
     "commit": {
-      "sha": "9e340e1988ee7754c2d5b70d49bf981831522ec3",
+      "sha": "4ac273cc62ea195621ecf8e505f9f743b521a473",
       "note": "the weaker of the two anchors per D10: both the author date and the committer date are fields the committer sets, so this is a cheap first check, never proof on its own."
     },
     "ci_run": {
       "present": true,
-      "run_id": "50559836251",
+      "run_id": "50704113827",
       "run_attempt": "1",
       "workflow": "forecast",
       "repository": "jjxobi/ex-ante",
-      "run_url": "https://github.com/jjxobi/ex-ante/actions/runs/50559836251",
+      "run_url": "https://github.com/jjxobi/ex-ante/actions/runs/50704113827",
       "note": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
     }
   },
   "horizon": "weekly",
   "model_version": "baseline-v1",
-  "input_catalogue_hash": "c2e06af6103aca487b4b134c207cfbf740cb62ca763e89b85959af01d9d57c43",
+  "input_catalogue_hash": "527f5c841da9290f9d3f779f950cce0854b77f06ef75baabbcf94d8e7a7474aa",
   "grid_hash": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44"
 }
