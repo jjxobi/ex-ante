@@ -38,7 +38,12 @@ def assert_utc(connection) -> str:
     assuming the SET took effect is the point: a guard that cannot observe the
     thing it guards is the failure mode this project keeps finding.
     """
-    effective = connection.sql("select current_setting('TimeZone')").fetchone()[0]
+    # .limit(1).fetchall() rather than .fetchone(): from DuckDB 2.0 a relation
+    # keeps no result between calls, so .fetchone() is gone and every call on a
+    # relation re-runs it. Read through connection.sql, never connection.execute:
+    # tests/test_warehouse.py proves this guard still fires when execute is
+    # swallowed, which is the whole reason the guard reads back at all.
+    effective = connection.sql("select current_setting('TimeZone')").limit(1).fetchall()[0][0]
     if effective != REQUIRED_TIMEZONE:
         raise TimezoneNotPinnedError(
             f"DuckDB session timezone is {effective!r}, expected "

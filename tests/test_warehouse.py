@@ -8,7 +8,7 @@ from eq import warehouse
 
 def test_connect_pins_timezone_to_utc(tmp_path):
     con = warehouse.connect(tmp_path / "t.duckdb")
-    assert con.sql("select current_setting('TimeZone')").fetchone()[0] == "UTC"
+    assert con.sql("select current_setting('TimeZone')").limit(1).fetchall()[0][0] == "UTC"
     con.close()
 
 
@@ -66,6 +66,6 @@ def test_date_cast_is_stable_once_pinned(tmp_path):
     con = warehouse.connect(tmp_path / "t.duckdb")
     got = con.sql(
         "select cast(TIMESTAMPTZ '2026-01-01 23:30:00+00' as date)"
-    ).fetchone()[0]
+    ).limit(1).fetchall()[0][0]
     assert got.isoformat() == "2026-01-01"
     con.close()
