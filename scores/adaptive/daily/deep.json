@@ -1,0 +1,4283 @@
+{
+  "horizon": "daily",
+  "model": "adaptive",
+  "schema_version": 1,
+  "stratum": "deep",
+  "windows": {
+    "2026-08-07": {
+      "accounting": null,
+      "expected_count": 1.1752006565131765,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@9c9b985d5830",
+      "target_snapshot_date": "2026-09-22",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.391475760370191,
+          "quantile": 0.508
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.921957894192747,
+          "quantile": 0.279
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.691242980635068,
+            0.6716084712256518
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.455756114181176,
+          "quantile": 0.57
+        }
+      },
+      "window_end_utc": "2026-08-08T00:00:00Z"
+    },
+    "2026-08-08": {
+      "accounting": null,
+      "expected_count": 1.1748225410032545,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@2a282c7fc78a",
+      "target_snapshot_date": "2026-09-23",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -28.965540898917023,
+          "quantile": 0.073
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -9.09680076343284,
+          "quantile": 0.179
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.1150992886265092,
+            0.9683738252513993
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -19.278742364802326,
+          "quantile": 0.671
+        }
+      },
+      "window_end_utc": "2026-08-09T00:00:00Z"
+    },
+    "2026-08-09": {
+      "accounting": null,
+      "expected_count": 1.1747472796893705,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@9e1a349a779b",
+      "target_snapshot_date": "2026-09-24",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1747472796893705,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30889703437908234
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-10T00:00:00Z"
+    },
+    "2026-08-10": {
+      "accounting": null,
+      "expected_count": 1.1755260789462825,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@80132b8bc51b",
+      "target_snapshot_date": "2026-09-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.800431303561469,
+          "quantile": 0.466
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.6690575652590782,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6913434407486745,
+            0.6714903940890873
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.117563433515306,
+          "quantile": 0.131
+        }
+      },
+      "window_end_utc": "2026-08-11T00:00:00Z"
+    },
+    "2026-08-11": {
+      "accounting": null,
+      "expected_count": 1.1750600213189264,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@b89fdb49c3e8",
+      "target_snapshot_date": "2026-09-26",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.590634814953912,
+          "quantile": 0.593
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.6690400634004563,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6911995554781923,
+            0.6716595014448968
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.907853958499568,
+          "quantile": 0.435
+        }
+      },
+      "window_end_utc": "2026-08-12T00:00:00Z"
+    },
+    "2026-08-12": {
+      "accounting": null,
+      "expected_count": 1.1748950209313456,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@3581bbc91486",
+      "target_snapshot_date": "2026-09-27",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -14.775359814180089,
+          "quantile": 0.342
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.668756461752529,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6911485990813642,
+            0.6717193740656118
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.092887131212722,
+          "quantile": 0.006
+        }
+      },
+      "window_end_utc": "2026-08-13T00:00:00Z"
+    },
+    "2026-08-13": {
+      "accounting": null,
+      "expected_count": 1.174941239328559,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@2af8c13e1091",
+      "target_snapshot_date": "2026-09-28",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.174941239328559,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30883712663177815
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-14T00:00:00Z"
+    },
+    "2026-08-14": {
+      "accounting": null,
+      "expected_count": 1.174941239328559,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@562441ae2d54",
+      "target_snapshot_date": "2026-09-29",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.174941239328559,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30883712663177815
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-15T00:00:00Z"
+    },
+    "2026-08-15": {
+      "accounting": null,
+      "expected_count": 1.1739889504164593,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@9e4b097cdfd2",
+      "target_snapshot_date": "2026-09-30",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -25.458154894980563,
+          "quantile": 0.127
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.798796105092804,
+          "quantile": 0.652
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11492165663132137,
+            0.9684433625990665
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.374918035814417,
+          "quantile": 0.952
+        }
+      },
+      "window_end_utc": "2026-08-16T00:00:00Z"
+    },
+    "2026-08-16": {
+      "accounting": null,
+      "expected_count": 1.1738504441017308,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@e23ee3a1c92e",
+      "target_snapshot_date": "2026-10-01",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.516144042441823,
+          "quantile": 0.096
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -9.723070314003607,
+          "quantile": 0.116
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11489215204629466,
+            0.9684549079369182
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -16.508417522103354,
+          "quantile": 0.99
+        }
+      },
+      "window_end_utc": "2026-08-17T00:00:00Z"
+    },
+    "2026-08-17": {
+      "accounting": null,
+      "expected_count": 1.1743615136170997,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@0789bbb6c94f",
+      "target_snapshot_date": "2026-10-02",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.253816649226891,
+          "quantile": 0.421
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8774110163235056,
+          "quantile": 0.821
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6909837806379459,
+            0.6719129744643099
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.36276872652481,
+          "quantile": 0.105
+        }
+      },
+      "window_end_utc": "2026-08-18T00:00:00Z"
+    },
+    "2026-08-18": {
+      "accounting": null,
+      "expected_count": 1.1752558725561992,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@88eed8ccd0d1",
+      "target_snapshot_date": "2026-10-03",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.660781661299504,
+          "quantile": 0.677
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.086596598587749,
+          "quantile": 0.668
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912600285052706,
+            0.6715884360867439
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.560415077922184,
+          "quantile": 0.938
+        }
+      },
+      "window_end_utc": "2026-08-19T00:00:00Z"
+    },
+    "2026-08-19": {
+      "accounting": null,
+      "expected_count": 1.1754195491107258,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@4dbf82b8cf72",
+      "target_snapshot_date": "2026-10-04",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.081701644958395,
+          "quantile": 0.637
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.50414812091785,
+          "quantile": 0.419
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6913105578647007,
+            0.671529047025214
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.56375912186705,
+          "quantile": 0.935
+        }
+      },
+      "window_end_utc": "2026-08-20T00:00:00Z"
+    },
+    "2026-08-20": {
+      "accounting": null,
+      "expected_count": 1.1751434965143521,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@d95f65653ad1",
+      "target_snapshot_date": "2026-10-05",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.795524553079742,
+          "quantile": 0.404
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.295312349324672,
+          "quantile": 0.535
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912253315797989,
+            0.671629211902576
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.48645897207329,
+          "quantile": 0.08
+        }
+      },
+      "window_end_utc": "2026-08-21T00:00:00Z"
+    },
+    "2026-08-21": {
+      "accounting": null,
+      "expected_count": 1.175224842352495,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@ab5fa6cc7596",
+      "target_snapshot_date": "2026-10-06",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.32595250261174,
+          "quantile": 0.506
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.1306422353477235,
+          "quantile": 0.234
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912504480924231,
+            0.6715996953745627
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.181544909395186,
+          "quantile": 0.672
+        }
+      },
+      "window_end_utc": "2026-08-22T00:00:00Z"
+    },
+    "2026-08-22": {
+      "accounting": null,
+      "expected_count": 1.1750023440908282,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@6b5cfdfe20fc",
+      "target_snapshot_date": "2026-10-07",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1750023440908282,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3088182557891304
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-23T00:00:00Z"
+    },
+    "2026-08-23": {
+      "accounting": null,
+      "expected_count": 1.17531230729454,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@0be7d528a8f7",
+      "target_snapshot_date": "2026-10-08",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.42887448480724,
+          "quantile": 0.487
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8777633553663238,
+          "quantile": 0.821
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912774516731366,
+            0.6715679589147594
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.537332727867845,
+          "quantile": 0.251
+        }
+      },
+      "window_end_utc": "2026-08-24T00:00:00Z"
+    },
+    "2026-08-24": {
+      "accounting": null,
+      "expected_count": 1.175214861394442,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@1623dd1869d7",
+      "target_snapshot_date": "2026-10-09",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.621703615341342,
+          "quantile": 0.68
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8775748848574056,
+          "quantile": 0.821
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912473664607178,
+            0.6716033169693187
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.730364860729854,
+          "quantile": 0.885
+        }
+      },
+      "window_end_utc": "2026-08-25T00:00:00Z"
+    },
+    "2026-08-25": {
+      "accounting": null,
+      "expected_count": 1.1752327115082173,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@9f7e0a129ee3",
+      "target_snapshot_date": "2026-10-10",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.673630460723308,
+          "quantile": 0.676
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8772230365671585,
+          "quantile": 0.821
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912528776811668,
+            0.6715968400519547
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.782640892981694,
+          "quantile": 0.853
+        }
+      },
+      "window_end_utc": "2026-08-26T00:00:00Z"
+    },
+    "2026-08-26": {
+      "accounting": null,
+      "expected_count": 1.1757590806273694,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@74bbce477925",
+      "target_snapshot_date": "2026-10-11",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.96123778741743,
+          "quantile": 0.296
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.621984314929192,
+          "quantile": 0.483
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3285941453332124,
+            0.8847010176047914
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -12.714733599775006,
+          "quantile": 0.847
+        }
+      },
+      "window_end_utc": "2026-08-27T00:00:00Z"
+    },
+    "2026-08-27": {
+      "accounting": null,
+      "expected_count": 1.1757590806273694,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@1eaa992b01ba",
+      "target_snapshot_date": "2026-10-12",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1757590806273694,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3085846501319396
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-28T00:00:00Z"
+    },
+    "2026-08-28": {
+      "accounting": null,
+      "expected_count": 1.1746057779751833,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@6a20c3efb28b",
+      "target_snapshot_date": "2026-10-13",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1746057779751833,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3089407469315819
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-29T00:00:00Z"
+    },
+    "2026-08-29": {
+      "accounting": null,
+      "expected_count": 1.1746029006715402,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@c45bab24615a",
+      "target_snapshot_date": "2026-10-14",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1746029006715402,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3089416358491974
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-30T00:00:00Z"
+    },
+    "2026-08-30": {
+      "accounting": null,
+      "expected_count": 1.1741569026123542,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@487b05ff2371",
+      "target_snapshot_date": "2026-10-15",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.011235773075242,
+          "quantile": 0.098
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.260376803309143,
+          "quantile": 0.305
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11495743762885702,
+            0.9684293594322166
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.46667941621571,
+          "quantile": 0.943
+        }
+      },
+      "window_end_utc": "2026-08-31T00:00:00Z"
+    },
+    "2026-08-31": {
+      "accounting": null,
+      "expected_count": 1.1741569026123542,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@78a6d8dc5fad",
+      "target_snapshot_date": "2026-10-16",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.530181837881834,
+          "quantile": 0.307
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.645270367326503,
+          "quantile": 0.82
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32801277173850174,
+            0.885042562371143
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.952413746976887,
+          "quantile": 0.547
+        }
+      },
+      "window_end_utc": "2026-09-01T00:00:00Z"
+    },
+    "2026-09-01": {
+      "accounting": null,
+      "expected_count": 1.1743805927371844,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@f238e9515b68",
+      "target_snapshot_date": "2026-10-17",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1743805927371844,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30901032366073955
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-02T00:00:00Z"
+    },
+    "2026-09-02": {
+      "accounting": null,
+      "expected_count": 1.1743223113667884,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 18,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@18d1ff2f5fae",
+      "target_snapshot_date": "2026-10-18",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1743223113667884,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30902833373068955
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-03T00:00:00Z"
+    },
+    "2026-09-04": {
+      "accounting": null,
+      "expected_count": 1.1735545030313397,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 9,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@dd83a86102a7",
+      "target_snapshot_date": "2026-10-20",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.546246370850398,
+          "quantile": 0.097
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.382414072221541,
+          "quantile": 0.278
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11482912038189752,
+            0.9684795680771648
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -19.6704750730578,
+          "quantile": 0.577
+        }
+      },
+      "window_end_utc": "2026-09-05T00:00:00Z"
+    },
+    "2026-09-05": {
+      "accounting": null,
+      "expected_count": 1.1733876893903927,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@c55c81a63792",
+      "target_snapshot_date": "2026-10-21",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1733876893903927,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3093172934157251
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-06T00:00:00Z"
+    },
+    "2026-09-06": {
+      "accounting": null,
+      "expected_count": 1.1741318779990797,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@93f43136b3ba",
+      "target_snapshot_date": "2026-10-22",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.432660611962447,
+          "quantile": 0.23
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.29251851276626,
+          "quantile": 0.147
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32800369009494157,
+            0.8850478939515635
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.207626774105165,
+          "quantile": 0.73
+        }
+      },
+      "window_end_utc": "2026-09-07T00:00:00Z"
+    },
+    "2026-09-07": {
+      "accounting": null,
+      "expected_count": 1.1737097314762877,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 4,
+      "observed_count": 4.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@82466c1b6a4e",
+      "target_snapshot_date": "2026-10-23",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -34.80273489392053,
+          "quantile": 0.028
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.74693134632377,
+          "quantile": 0.514
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 4.0,
+          "quantile": [
+            0.03153336536309903,
+            0.9929175949226267
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -23.12556388120281,
+          "quantile": 0.906
+        }
+      },
+      "window_end_utc": "2026-09-08T00:00:00Z"
+    },
+    "2026-09-08": {
+      "accounting": null,
+      "expected_count": 1.1737097314762877,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@4415e70bb4a2",
+      "target_snapshot_date": "2026-10-24",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1737097314762877,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30921769626744744
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-09T00:00:00Z"
+    },
+    "2026-09-09": {
+      "accounting": null,
+      "expected_count": 1.1742785102711921,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 10,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@17da3e731154",
+      "target_snapshot_date": "2026-10-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.801683124604864,
+          "quantile": 0.668
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.087002185414809,
+          "quantile": 0.668
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6909581301932775,
+            0.6719430962947845
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.701056354107267,
+          "quantile": 0.907
+        }
+      },
+      "window_end_utc": "2026-09-10T00:00:00Z"
+    },
+    "2026-09-11": {
+      "accounting": null,
+      "expected_count": 1.1741066819487664,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@04c942fc358e",
+      "target_snapshot_date": "2026-10-27",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1741066819487664,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30909497651525836
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-12T00:00:00Z"
+    },
+    "2026-09-12": {
+      "accounting": null,
+      "expected_count": 1.1736938293939896,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@636c43e32ea3",
+      "target_snapshot_date": "2026-10-28",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.191442098137458,
+          "quantile": 0.516
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.295534880296672,
+          "quantile": 0.536
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6907773864882014,
+            0.672155286899679
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.8823692831606404,
+          "quantile": 0.44
+        }
+      },
+      "window_end_utc": "2026-09-13T00:00:00Z"
+    },
+    "2026-09-13": {
+      "accounting": null,
+      "expected_count": 1.1733490914435194,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@7f8ecf2fe171",
+      "target_snapshot_date": "2026-10-29",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.777306463107239,
+          "quantile": 0.673
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.669553905370485,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6906707673414032,
+            0.6722804067554824
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.094265597352489,
+          "quantile": 0.706
+        }
+      },
+      "window_end_utc": "2026-09-14T00:00:00Z"
+    },
+    "2026-09-14": {
+      "accounting": null,
+      "expected_count": 1.1737254286634613,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@855a9c1378ae",
+      "target_snapshot_date": "2026-10-30",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -22.819325892218856,
+          "quantile": 0.145
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.7092760813006205,
+          "quantile": 0.094
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32785618148085094,
+            0.8851344762457601
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.484101294565349,
+          "quantile": 0.229
+        }
+      },
+      "window_end_utc": "2026-09-15T00:00:00Z"
+    },
+    "2026-09-15": {
+      "accounting": null,
+      "expected_count": 1.1737254286634613,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@89c75e58a7ab",
+      "target_snapshot_date": "2026-10-31",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.835948270123428,
+          "quantile": 0.665
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.2954544391724196,
+          "quantile": 0.535
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6907871575425126,
+            0.6721438185191491
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.526951219562718,
+          "quantile": 0.94
+        }
+      },
+      "window_end_utc": "2026-09-16T00:00:00Z"
+    },
+    "2026-09-16": {
+      "accounting": null,
+      "expected_count": 1.1737957658202287,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@e2a767577097",
+      "target_snapshot_date": "2026-11-01",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.895393094578793,
+          "quantile": 0.286
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.039360510949211,
+          "quantile": 0.39
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32788170888091484,
+            0.8851194947175884
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -12.230133579358267,
+          "quantile": 0.931
+        }
+      },
+      "window_end_utc": "2026-09-17T00:00:00Z"
+    },
+    "2026-09-17": {
+      "accounting": null,
+      "expected_count": 1.173432112065897,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@b5db13a8b0dc",
+      "target_snapshot_date": "2026-11-02",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -12.391191477395097,
+          "quantile": 0.376
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.3385623811063105,
+          "quantile": 0.199
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6906964469808337,
+            0.6722502745079331
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.039129868041103,
+          "quantile": 0.148
+        }
+      },
+      "window_end_utc": "2026-09-18T00:00:00Z"
+    },
+    "2026-09-18": {
+      "accounting": null,
+      "expected_count": 1.1737637978971545,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@4a3222c01cdf",
+      "target_snapshot_date": "2026-11-03",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.989057302132217,
+          "quantile": 0.214
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.579385359777331,
+          "quantile": 0.899
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3278701068247416,
+            0.8851263038470704
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.7837504359543,
+          "quantile": 0.178
+        }
+      },
+      "window_end_utc": "2026-09-19T00:00:00Z"
+    },
+    "2026-09-19": {
+      "accounting": null,
+      "expected_count": 1.1736503380576608,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@0f327d422dbd",
+      "target_snapshot_date": "2026-11-04",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.997386222443224,
+          "quantile": 0.539
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.6702195670521434,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6907639376910659,
+            0.6721710713774347
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.313635156265724,
+          "quantile": 0.307
+        }
+      },
+      "window_end_utc": "2026-09-20T00:00:00Z"
+    },
+    "2026-09-20": {
+      "accounting": null,
+      "expected_count": 1.1739693425604878,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@746b34ea0c56",
+      "target_snapshot_date": "2026-11-05",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -16.62637609363922,
+          "quantile": 0.323
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.4809746228705,
+          "quantile": 0.524
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32794470379100293,
+            0.8850825204046225
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -12.212771801333723,
+          "quantile": 0.932
+        }
+      },
+      "window_end_utc": "2026-09-21T00:00:00Z"
+    },
+    "2026-09-21": {
+      "accounting": null,
+      "expected_count": 1.173988635188607,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@6d736ea18f2a",
+      "target_snapshot_date": "2026-11-06",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -21.318218664181767,
+          "quantile": 0.166
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.54282452792823,
+          "quantile": 0.052
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32795170542041796,
+            0.885078410521712
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.149630860706122,
+          "quantile": 0.752
+        }
+      },
+      "window_end_utc": "2026-09-22T00:00:00Z"
+    },
+    "2026-09-22": {
+      "accounting": null,
+      "expected_count": 1.173988635188607,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@4bfe6a671a26",
+      "target_snapshot_date": "2026-11-07",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.178577071781515,
+          "quantile": 0.521
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.7128289071631664,
+          "quantile": 0.338
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6908685336704726,
+            0.672048294579582
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.4521665703702284,
+          "quantile": 0.569
+        }
+      },
+      "window_end_utc": "2026-09-23T00:00:00Z"
+    },
+    "2026-09-23": {
+      "accounting": null,
+      "expected_count": 1.1744068457356653,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@626354ac4d5b",
+      "target_snapshot_date": "2026-11-08",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.492964090038631,
+          "quantile": 0.59
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.5042531362417373,
+          "quantile": 0.419
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6909977886803309,
+            0.6718965236409468
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.975067316056946,
+          "quantile": 0.774
+        }
+      },
+      "window_end_utc": "2026-09-24T00:00:00Z"
+    },
+    "2026-09-24": {
+      "accounting": null,
+      "expected_count": 1.174442691518917,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@8b7713980568",
+      "target_snapshot_date": "2026-11-09",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.43596757411586,
+          "quantile": 0.234
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.6645115873629575,
+          "quantile": 0.237
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3281164845552904,
+            0.8849816674013413
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.14601203296941,
+          "quantile": 0.745
+        }
+      },
+      "window_end_utc": "2026-09-25T00:00:00Z"
+    },
+    "2026-09-25": {
+      "accounting": null,
+      "expected_count": 1.174289856986252,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@038757c54dd7",
+      "target_snapshot_date": "2026-11-10",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -28.336328947335886,
+          "quantile": 0.088
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -10.552402436786378,
+          "quantile": 0.07
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11498576559179008,
+            0.9684182716467474
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -16.499953685115777,
+          "quantile": 0.993
+        }
+      },
+      "window_end_utc": "2026-09-26T00:00:00Z"
+    },
+    "2026-09-26": {
+      "accounting": null,
+      "expected_count": 1.174648361789635,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@ac08f6d9e24b",
+      "target_snapshot_date": "2026-11-11",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.89197214258298,
+          "quantile": 0.459
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.7126605836936255,
+          "quantile": 0.338
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6910724086637523,
+            0.671808880410989
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.165632033344654,
+          "quantile": 0.357
+        }
+      },
+      "window_end_utc": "2026-09-27T00:00:00Z"
+    },
+    "2026-09-27": {
+      "accounting": null,
+      "expected_count": 1.1752327286050614,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@e73215b32413",
+      "target_snapshot_date": "2026-11-12",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -28.933004720734225,
+          "quantile": 0.075
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -9.29876756108858,
+          "quantile": 0.154
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11518673477262953,
+            0.9683395747050295
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -18.351729283676086,
+          "quantile": 0.834
+        }
+      },
+      "window_end_utc": "2026-09-28T00:00:00Z"
+    },
+    "2026-09-28": {
+      "accounting": null,
+      "expected_count": 1.1753208548402148,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@292dd7bed84f",
+      "target_snapshot_date": "2026-11-13",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -21.489803109197815,
+          "quantile": 0.16
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.66310794600161,
+          "quantile": 0.247
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32843514252098327,
+            0.8847944746849801
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.201867942654161,
+          "quantile": 0.265
+        }
+      },
+      "window_end_utc": "2026-09-29T00:00:00Z"
+    },
+    "2026-09-29": {
+      "accounting": null,
+      "expected_count": 1.1754701058531047,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@7a47e03c100d",
+      "target_snapshot_date": "2026-11-14",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1754701058531047,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30867383619719396
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-30T00:00:00Z"
+    },
+    "2026-09-30": {
+      "accounting": null,
+      "expected_count": 1.1761610756408325,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 9,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@b905209ddc8e",
+      "target_snapshot_date": "2026-11-15",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -15.439425235823995,
+          "quantile": 0.341
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.375040861788352,
+          "quantile": 0.949
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3287399932631476,
+            0.8846152619333971
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -11.440146194513762,
+          "quantile": 0.99
+        }
+      },
+      "window_end_utc": "2026-10-01T00:00:00Z"
+    },
+    "2026-10-01": {
+      "accounting": null,
+      "expected_count": 1.1758829922231804,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@7ff67f201376",
+      "target_snapshot_date": "2026-11-16",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.267158819463956,
+          "quantile": 0.618
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.0886901716261175,
+          "quantile": 0.67
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6914535847155816,
+            0.6713608973287966
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.164605003732139,
+          "quantile": 0.681
+        }
+      },
+      "window_end_utc": "2026-10-02T00:00:00Z"
+    },
+    "2026-10-02": {
+      "accounting": null,
+      "expected_count": 1.1767192806448725,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@e38e281f239b",
+      "target_snapshot_date": "2026-11-17",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.24064209416832,
+          "quantile": 0.524
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.0883086398876656,
+          "quantile": 0.67
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6917115106449718,
+            0.6710574987799711
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.138344469342286,
+          "quantile": 0.371
+        }
+      },
+      "window_end_utc": "2026-10-03T00:00:00Z"
+    },
+    "2026-10-03": {
+      "accounting": null,
+      "expected_count": 1.1766881374119693,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@ef8e76b4051a",
+      "target_snapshot_date": "2026-11-18",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.73910749014932,
+          "quantile": 0.296
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.206309852270272,
+          "quantile": 0.637
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3289312033938593,
+            0.8845027897823359
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -12.908928436633186,
+          "quantile": 0.797
+        }
+      },
+      "window_end_utc": "2026-10-04T00:00:00Z"
+    },
+    "2026-10-04": {
+      "accounting": null,
+      "expected_count": 1.176564559926792,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@0cfd50909194",
+      "target_snapshot_date": "2026-11-19",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.98189261763763,
+          "quantile": 0.208
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.038625210266201,
+          "quantile": 0.391
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32888637268645904,
+            0.8845291642781099
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -14.319311729696125,
+          "quantile": 0.44
+        }
+      },
+      "window_end_utc": "2026-10-05T00:00:00Z"
+    },
+    "2026-10-05": {
+      "accounting": null,
+      "expected_count": 1.1768946074078048,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@7930afdfe3f7",
+      "target_snapshot_date": "2026-11-20",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.868713581950177,
+          "quantile": 0.557
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.336771230285384,
+          "quantile": 0.201
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6917655571298238,
+            0.6709938965014357
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.517927025117047,
+          "quantile": 0.946
+        }
+      },
+      "window_end_utc": "2026-10-06T00:00:00Z"
+    },
+    "2026-10-06": {
+      "accounting": null,
+      "expected_count": 1.1769053533165579,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@730bce818e3d",
+      "target_snapshot_date": "2026-11-21",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1769053533165579,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3082311306287752
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-07T00:00:00Z"
+    },
+    "2026-10-07": {
+      "accounting": null,
+      "expected_count": 1.176943761754751,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@d06700da7465",
+      "target_snapshot_date": "2026-11-22",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -20.15175391870017,
+          "quantile": 0.21
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.582593333737663,
+          "quantile": 0.856
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32902393463673085,
+            0.8844482259795559
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.945470193227141,
+          "quantile": 0.156
+        }
+      },
+      "window_end_utc": "2026-10-08T00:00:00Z"
+    },
+    "2026-10-08": {
+      "accounting": null,
+      "expected_count": 1.1763367742173354,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@1f347eaef413",
+      "target_snapshot_date": "2026-11-23",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1763367742173354,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30840643423964204
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-09T00:00:00Z"
+    },
+    "2026-10-09": {
+      "accounting": null,
+      "expected_count": 1.1766389384785265,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@bd5cf1661050",
+      "target_snapshot_date": "2026-11-24",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1766389384785265,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30831325891512906
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-10T00:00:00Z"
+    },
+    "2026-10-10": {
+      "accounting": null,
+      "expected_count": 1.1763156394050718,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@02da72b9c64b",
+      "target_snapshot_date": "2026-11-25",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1763156394050718,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3084129524206108
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-11T00:00:00Z"
+    },
+    "2026-10-11": {
+      "accounting": null,
+      "expected_count": 1.1757706113190443,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@bb4f31f8334d",
+      "target_snapshot_date": "2026-11-26",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1757706113190443,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3085810919579979
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-12T00:00:00Z"
+    },
+    "2026-10-12": {
+      "accounting": null,
+      "expected_count": 1.1754545783741928,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@e10e6443d057",
+      "target_snapshot_date": "2026-11-27",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.48446055694271,
+          "quantile": 0.411
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.920507764262239,
+          "quantile": 0.279
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6913213708391125,
+            0.6715163370543222
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.55015316229756,
+          "quantile": 0.245
+        }
+      },
+      "window_end_utc": "2026-10-13T00:00:00Z"
+    },
+    "2026-10-13": {
+      "accounting": null,
+      "expected_count": 1.1751409296606563,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@b8b90e1b21b6",
+      "target_snapshot_date": "2026-11-28",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.279511558039907,
+          "quantile": 0.232
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.6511511899097195,
+          "quantile": 0.822
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32836985670272,
+            0.8848328376401914
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.696554057870912,
+          "quantile": 0.187
+        }
+      },
+      "window_end_utc": "2026-10-14T00:00:00Z"
+    },
+    "2026-10-14": {
+      "accounting": null,
+      "expected_count": 1.175027642155389,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@52f0f1ed1d66",
+      "target_snapshot_date": "2026-11-29",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -29.867744213217723,
+          "quantile": 0.068
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.830172999457826,
+          "quantile": 0.907
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11514301011882078,
+            0.9683567020919107
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -23.44789203782991,
+          "quantile": 0.085
+        }
+      },
+      "window_end_utc": "2026-10-15T00:00:00Z"
+    },
+    "2026-10-15": {
+      "accounting": null,
+      "expected_count": 1.1748739032442597,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@15d3eb684ed6",
+      "target_snapshot_date": "2026-11-30",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -22.43193184172194,
+          "quantile": 0.144
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -9.576007367208415,
+          "quantile": 0.025
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3282729629900336,
+            0.8848897630556556
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.23078349992837,
+          "quantile": 0.726
+        }
+      },
+      "window_end_utc": "2026-10-16T00:00:00Z"
+    },
+    "2026-10-16": {
+      "accounting": null,
+      "expected_count": 1.1756074929369447,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@8d1065f2774e",
+      "target_snapshot_date": "2026-12-01",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1756074929369447,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3086314313119896
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-17T00:00:00Z"
+    },
+    "2026-10-17": {
+      "accounting": null,
+      "expected_count": 1.176156709377047,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 12,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@4f38473472cb",
+      "target_snapshot_date": "2026-12-02",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.819071424125532,
+          "quantile": 0.212
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.663693264762366,
+          "quantile": 0.247
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3287384091848302,
+            0.8846161934972969
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.531136921489544,
+          "quantile": 0.641
+        }
+      },
+      "window_end_utc": "2026-10-18T00:00:00Z"
+    },
+    "2026-10-18": {
+      "accounting": null,
+      "expected_count": 1.1759970095956935,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@909ce8d64ccc",
+      "target_snapshot_date": "2026-12-03",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.372960362986984,
+          "quantile": 0.306
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.580988022878816,
+          "quantile": 0.856
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.32868046947235163,
+            0.8846502642748333
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.167619221497487,
+          "quantile": 0.745
+        }
+      },
+      "window_end_utc": "2026-10-19T00:00:00Z"
+    },
+    "2026-10-19": {
+      "accounting": null,
+      "expected_count": 1.175990195587635,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@f09850dd7312",
+      "target_snapshot_date": "2026-12-04",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -18.170922174335747,
+          "quantile": 0.278
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.164993593957529,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3286779972924597,
+            0.8846517179087019
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -14.381570687263476,
+          "quantile": 0.43
+        }
+      },
+      "window_end_utc": "2026-10-20T00:00:00Z"
+    },
+    "2026-10-20": {
+      "accounting": null,
+      "expected_count": 1.175990195587635,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@b0197b1cf622",
+      "target_snapshot_date": "2026-12-05",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.175990195587635,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3085133398435406
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-21T00:00:00Z"
+    },
+    "2026-10-21": {
+      "accounting": null,
+      "expected_count": 1.1765939938588863,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@56617f50c578",
+      "target_snapshot_date": "2026-12-06",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.609071390139025,
+          "quantile": 0.687
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8793053537690536,
+          "quantile": 0.822
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6916728837513149,
+            0.6711029493707186
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.715795861287839,
+          "quantile": 0.893
+        }
+      },
+      "window_end_utc": "2026-10-22T00:00:00Z"
+    },
+    "2026-10-22": {
+      "accounting": null,
+      "expected_count": 1.1762963133608166,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@f348a81eb5c0",
+      "target_snapshot_date": "2026-12-07",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1762963133608166,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30841891288057405
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-23T00:00:00Z"
+    },
+    "2026-10-23": {
+      "accounting": null,
+      "expected_count": 1.1762350788975175,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@2d5b87932621",
+      "target_snapshot_date": "2026-12-08",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1762350788975175,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30843779932542026
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-24T00:00:00Z"
+    },
+    "2026-10-24": {
+      "accounting": null,
+      "expected_count": 1.1758193886037493,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@a4b40aef0420",
+      "target_snapshot_date": "2026-12-09",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.071270783049588,
+          "quantile": 0.631
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.670811953615348,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6914339594226937,
+            0.6713839737527942
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.38660469739288,
+          "quantile": 0.591
+        }
+      },
+      "window_end_utc": "2026-10-25T00:00:00Z"
+    },
+    "2026-10-25": {
+      "accounting": null,
+      "expected_count": 1.1753220961993787,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@55e67e0a7fd9",
+      "target_snapshot_date": "2026-12-10",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1753220961993787,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3087195262860075
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-26T00:00:00Z"
+    },
+    "2026-10-26": {
+      "accounting": null,
+      "expected_count": 1.1752953501855723,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@9450e2654504",
+      "target_snapshot_date": "2026-12-11",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -12.173058715815351,
+          "quantile": 0.376
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.879007472443746,
+          "quantile": 0.822
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.691272216586858,
+            0.6715741117317064
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -10.280275371056115,
+          "quantile": 0.052
+        }
+      },
+      "window_end_utc": "2026-10-27T00:00:00Z"
+    },
+    "2026-10-27": {
+      "accounting": null,
+      "expected_count": 1.1752953501855723,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 8,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@eaff76437a65",
+      "target_snapshot_date": "2026-12-12",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.227138690524903,
+          "quantile": 0.432
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.171636504549397,
+          "quantile": 0.091
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.691272216586858,
+            0.6715741117317064
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.041726313660014,
+          "quantile": 0.755
+        }
+      },
+      "window_end_utc": "2026-10-28T00:00:00Z"
+    },
+    "2026-10-28": {
+      "accounting": null,
+      "expected_count": 1.1748665690119997,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@b3457575019e",
+      "target_snapshot_date": "2026-12-13",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -18.465288902894375,
+          "quantile": 0.264
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.7323118913317614,
+          "quantile": 0.218
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3282703016222204,
+            0.8848913264365711
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -12.800978066591238,
+          "quantile": 0.821
+        }
+      },
+      "window_end_utc": "2026-10-29T00:00:00Z"
+    },
+    "2026-10-29": {
+      "accounting": null,
+      "expected_count": 1.1750372754121923,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@3d490292416c",
+      "target_snapshot_date": "2026-12-14",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.816740684807728,
+          "quantile": 0.664
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.087510915376177,
+          "quantile": 0.668
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6911925314521983,
+            0.671667755017147
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.715492364867351,
+          "quantile": 0.892
+        }
+      },
+      "window_end_utc": "2026-10-30T00:00:00Z"
+    },
+    "2026-10-30": {
+      "accounting": null,
+      "expected_count": 1.1753279015654192,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@5f9820136208",
+      "target_snapshot_date": "2026-12-15",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.086122516713347,
+          "quantile": 0.434
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.5042935731090044,
+          "quantile": 0.419
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.691282265938644,
+            0.6715623006117204
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.568048215865666,
+          "quantile": 0.248
+        }
+      },
+      "window_end_utc": "2026-10-31T00:00:00Z"
+    },
+    "2026-10-31": {
+      "accounting": null,
+      "expected_count": 1.1752686818132112,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@bb3e01100541",
+      "target_snapshot_date": "2026-12-16",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1752686818132112,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3087360167904132
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-01T00:00:00Z"
+    },
+    "2026-11-01": {
+      "accounting": null,
+      "expected_count": 1.1748521629723694,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@74d2fa052f6d",
+      "target_snapshot_date": "2026-12-17",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.71819880382444,
+          "quantile": 0.675
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8791825301805236,
+          "quantile": 0.822
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6911353620570401,
+            0.6717349258959244
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.825306431604908,
+          "quantile": 0.84
+        }
+      },
+      "window_end_utc": "2026-11-02T00:00:00Z"
+    },
+    "2026-11-02": {
+      "accounting": null,
+      "expected_count": 1.1745622382847727,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 10,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@79e4acff95d1",
+      "target_snapshot_date": "2026-12-18",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -29.75362063515749,
+          "quantile": 0.059
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.633758935670821,
+          "quantile": 0.447
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11504380886386367,
+            0.968395549136459
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -20.836312274239226,
+          "quantile": 0.349
+        }
+      },
+      "window_end_utc": "2026-11-03T00:00:00Z"
+    },
+    "2026-11-03": {
+      "accounting": null,
+      "expected_count": 1.1747931560164886,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@9e340e1988ee",
+      "target_snapshot_date": "2026-12-19",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -13.444602757090165,
+          "quantile": 0.354
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.9632545639390715,
+          "quantile": 0.112
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6911171363572597,
+            0.6717563378610063
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.467647131801543,
+          "quantile": 0.115
+        }
+      },
+      "window_end_utc": "2026-11-04T00:00:00Z"
+    },
+    "2026-11-04": {
+      "accounting": null,
+      "expected_count": 1.174998322027117,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@4ac273cc62ea",
+      "target_snapshot_date": "2026-12-20",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -25.413942172249254,
+          "quantile": 0.117
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.59199067817258,
+          "quantile": 0.701
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.11513675954993419,
+            0.9683591502584399
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.539079598640125,
+          "quantile": 0.936
+        }
+      },
+      "window_end_utc": "2026-11-05T00:00:00Z"
+    },
+    "2026-11-05": {
+      "accounting": null,
+      "expected_count": 1.1749441792938904,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@90e9f3a421c5",
+      "target_snapshot_date": "2026-12-21",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -21.642905538781637,
+          "quantile": 0.165
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.997567898166066,
+          "quantile": 0.687
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.3282984638644961,
+            0.8848747824516732
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.020246018049313,
+          "quantile": 0.086
+        }
+      },
+      "window_end_utc": "2026-11-06T00:00:00Z"
+    },
+    "2026-11-06": {
+      "accounting": null,
+      "expected_count": 1.1755851590044286,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@02acb60de238",
+      "target_snapshot_date": "2026-12-22",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.414397672960554,
+          "quantile": 0.702
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.6711346306687944,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6913616756574772,
+            0.6714689579395878
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.729443914582135,
+          "quantile": 0.885
+        }
+      },
+      "window_end_utc": "2026-11-07T00:00:00Z"
+    },
+    "2026-11-07": {
+      "accounting": null,
+      "expected_count": 1.1759289263631998,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@ff65d7dfe909",
+      "target_snapshot_date": "2026-12-23",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1759289263631998,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3085322427956795
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-08T00:00:00Z"
+    },
+    "2026-11-08": {
+      "accounting": null,
+      "expected_count": 1.1756263997447403,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@bc13a22140b1",
+      "target_snapshot_date": "2026-12-24",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.439934389149856,
+          "quantile": 0.597
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.8793175944933935,
+          "quantile": 0.822
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6913744038679996,
+            0.6714539945817388
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.546791506622974,
+          "quantile": 0.542
+        }
+      },
+      "window_end_utc": "2026-11-09T00:00:00Z"
+    },
+    "2026-11-09": {
+      "accounting": null,
+      "expected_count": 1.175276552161342,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@f6be0b6f46ad",
+      "target_snapshot_date": "2026-12-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.358974616130302,
+          "quantile": 0.419
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.962590529440588,
+          "quantile": 0.112
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.6912664130599575,
+            0.6715809325353395
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.38261101797241,
+          "quantile": 0.597
+        }
+      },
+      "window_end_utc": "2026-11-10T00:00:00Z"
+    },
+    "2026-11-10": {
+      "accounting": null,
+      "expected_count": 1.1754309200419946,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@a0bdaf813106",
+      "target_snapshot_date": "2026-12-26",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1754309200419946,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.3086859320688256
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-11T00:00:00Z"
+    },
+    "2026-11-11": {
+      "accounting": null,
+      "expected_count": 1.1751378054989696,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/adaptive/daily/deep.json@c79a35253fd8",
+      "target_snapshot_date": "2026-12-27",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -1.1751378054989696,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.30877642566658914
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-12T00:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,4283 @@
+{
+  "horizon": "daily",
+  "model": "baseline",
+  "schema_version": 1,
+  "stratum": "shallow",
+  "windows": {
+    "2026-08-07": {
+      "accounting": null,
+      "expected_count": 2.1647484485771846,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@9c9b985d5830",
+      "target_snapshot_date": "2026-09-22",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1647484485771846,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11477880373747912
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-08T00:00:00Z"
+    },
+    "2026-08-08": {
+      "accounting": null,
+      "expected_count": 2.164412325541579,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@2a282c7fc78a",
+      "target_snapshot_date": "2026-09-23",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.164412325541579,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11481739002192078
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-09T00:00:00Z"
+    },
+    "2026-08-09": {
+      "accounting": null,
+      "expected_count": 2.163609985223661,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@9e1a349a779b",
+      "target_snapshot_date": "2026-09-24",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.513413394372652,
+          "quantile": 0.74
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.1085183160259224,
+          "quantile": 0.676
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.885090450390134,
+            0.36352899854332577
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.013063209224457,
+          "quantile": 0.273
+        }
+      },
+      "window_end_utc": "2026-08-10T00:00:00Z"
+    },
+    "2026-08-10": {
+      "accounting": null,
+      "expected_count": 2.1630544210022595,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@80132b8bc51b",
+      "target_snapshot_date": "2026-09-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -33.56078447478298,
+          "quantile": 0.165
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -9.624265466165975,
+          "quantile": 0.139
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.36736381389542494,
+            0.8265677451915086
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -23.496354775461505,
+          "quantile": 0.14
+        }
+      },
+      "window_end_utc": "2026-08-11T00:00:00Z"
+    },
+    "2026-08-11": {
+      "accounting": null,
+      "expected_count": 2.1625568468329632,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 4,
+      "observed_count": 4.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@b89fdb49c3e8",
+      "target_snapshot_date": "2026-09-26",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -41.870835311387204,
+          "quantile": 0.063
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.286742273080055,
+          "quantile": 0.643
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 4.0,
+          "quantile": [
+            0.1733357687649274,
+            0.9314910443950681
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -31.41634629063987,
+          "quantile": 0.049
+        }
+      },
+      "window_end_utc": "2026-08-12T00:00:00Z"
+    },
+    "2026-08-12": {
+      "accounting": null,
+      "expected_count": 2.162670467319261,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@3581bbc91486",
+      "target_snapshot_date": "2026-09-27",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.162670467319261,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11501755991997616
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-13T00:00:00Z"
+    },
+    "2026-08-13": {
+      "accounting": null,
+      "expected_count": 2.163532337208191,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@2af8c13e1091",
+      "target_snapshot_date": "2026-09-28",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.53784876546737,
+          "quantile": 0.278
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.624238545194511,
+          "quantile": 0.757
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3674923562423562,
+            0.8264750535888864
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -22.265390302128907,
+          "quantile": 0.255
+        }
+      },
+      "window_end_utc": "2026-08-14T00:00:00Z"
+    },
+    "2026-08-14": {
+      "accounting": null,
+      "expected_count": 2.163892086516008,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@562441ae2d54",
+      "target_snapshot_date": "2026-09-29",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.163892086516008,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11487713804930462
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-15T00:00:00Z"
+    },
+    "2026-08-15": {
+      "accounting": null,
+      "expected_count": 2.163216626946189,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@9e4b097cdfd2",
+      "target_snapshot_date": "2026-09-30",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -8.997313141000877,
+          "quantile": 0.839
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.708973051709287,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8850452408764491,
+            0.36362680540621034
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -6.89671975545557,
+          "quantile": 0.698
+        }
+      },
+      "window_end_utc": "2026-08-16T00:00:00Z"
+    },
+    "2026-08-16": {
+      "accounting": null,
+      "expected_count": 2.162961412309925,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@e23ee3a1c92e",
+      "target_snapshot_date": "2026-10-01",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -32.08886528909599,
+          "quantile": 0.185
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.628656674418431,
+          "quantile": 0.734
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.36733879734878894,
+            0.8265857821876487
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -25.020008391113244,
+          "quantile": 0.055
+        }
+      },
+      "window_end_utc": "2026-08-17T00:00:00Z"
+    },
+    "2026-08-17": {
+      "accounting": null,
+      "expected_count": 2.1622765220132534,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@0789bbb6c94f",
+      "target_snapshot_date": "2026-10-02",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -12.104621764832888,
+          "quantile": 0.73
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.5078828509313817,
+          "quantile": 0.443
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8849371205260582,
+            0.3638606423156866
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.205624003950337,
+          "quantile": 0.215
+        }
+      },
+      "window_end_utc": "2026-08-18T00:00:00Z"
+    },
+    "2026-08-18": {
+      "accounting": null,
+      "expected_count": 2.162355901171229,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@88eed8ccd0d1",
+      "target_snapshot_date": "2026-10-03",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -30.578822107280555,
+          "quantile": 0.212
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.228957701473583,
+          "quantile": 0.862
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.367175928745038,
+            0.8267031919194615
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -23.909429739548465,
+          "quantile": 0.119
+        }
+      },
+      "window_end_utc": "2026-08-19T00:00:00Z"
+    },
+    "2026-08-19": {
+      "accounting": null,
+      "expected_count": 2.1623555113909294,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@4dbf82b8cf72",
+      "target_snapshot_date": "2026-10-04",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -18.532612180460085,
+          "quantile": 0.558
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.229894011821878,
+          "quantile": 0.641
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6361590096475616,
+            0.632824176099307
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.910170219107247,
+          "quantile": 0.52
+        }
+      },
+      "window_end_utc": "2026-08-20T00:00:00Z"
+    },
+    "2026-08-20": {
+      "accounting": null,
+      "expected_count": 2.162264033586408,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@d95f65653ad1",
+      "target_snapshot_date": "2026-10-05",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.162264033586408,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11506431643726737
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-21T00:00:00Z"
+    },
+    "2026-08-21": {
+      "accounting": null,
+      "expected_count": 2.1624711079672894,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@ab5fa6cc7596",
+      "target_snapshot_date": "2026-10-06",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.364099729497735,
+          "quantile": 0.802
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.1081918575888223,
+          "quantile": 0.676
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8849595079680233,
+            0.3638122322974673
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.864688363198714,
+          "quantile": 0.563
+        }
+      },
+      "window_end_utc": "2026-08-22T00:00:00Z"
+    },
+    "2026-08-22": {
+      "accounting": null,
+      "expected_count": 2.161401931699577,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@6b5cfdfe20fc",
+      "target_snapshot_date": "2026-10-07",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.402905610510587,
+          "quantile": 0.798
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.1081918575888228,
+          "quantile": 0.676
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8848364436271038,
+            0.3640782895786673
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.904068874834809,
+          "quantile": 0.55
+        }
+      },
+      "window_end_utc": "2026-08-23T00:00:00Z"
+    },
+    "2026-08-23": {
+      "accounting": null,
+      "expected_count": 2.1610118635799886,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@0be7d528a8f7",
+      "target_snapshot_date": "2026-10-08",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -7.285148029144029,
+          "quantile": 0.869
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.7084804183286506,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8847915132328367,
+            0.3641753934561013
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -5.186232314601613,
+          "quantile": 0.845
+        }
+      },
+      "window_end_utc": "2026-08-24T00:00:00Z"
+    },
+    "2026-08-24": {
+      "accounting": null,
+      "expected_count": 2.1605321994538063,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@1623dd1869d7",
+      "target_snapshot_date": "2026-10-09",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1605321994538063,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.1152637614008669
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-25T00:00:00Z"
+    },
+    "2026-08-25": {
+      "accounting": null,
+      "expected_count": 2.1609810876345854,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@9f7e0a129ee3",
+      "target_snapshot_date": "2026-10-10",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -22.90750295548315,
+          "quantile": 0.388
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.227604337770403,
+          "quantile": 0.065
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6358169442886258,
+            0.6331938920062243
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.287453459465226,
+          "quantile": 0.342
+        }
+      },
+      "window_end_utc": "2026-08-26T00:00:00Z"
+    },
+    "2026-08-26": {
+      "accounting": null,
+      "expected_count": 2.1602737661724927,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@74bbce477925",
+      "target_snapshot_date": "2026-10-11",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1602737661724927,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11529355324237821
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-27T00:00:00Z"
+    },
+    "2026-08-27": {
+      "accounting": null,
+      "expected_count": 2.1602737661724927,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 5,
+      "observed_count": 5.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@1eaa992b01ba",
+      "target_snapshot_date": "2026-10-12",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -49.131649809017645,
+          "quantile": 0.028
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.679116209276698,
+          "quantile": 0.987
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 5.0,
+          "quantile": [
+            0.06826985969275146,
+            0.9769331900317644
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -38.43534985666313,
+          "quantile": 0.028
+        }
+      },
+      "window_end_utc": "2026-08-28T00:00:00Z"
+    },
+    "2026-08-28": {
+      "accounting": null,
+      "expected_count": 2.159585889691808,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@6a20c3efb28b",
+      "target_snapshot_date": "2026-10-13",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -34.435953933640576,
+          "quantile": 0.158
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -9.026652036068008,
+          "quantile": 0.207
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.36643076517536466,
+            0.8272399508364309
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -24.967791732613918,
+          "quantile": 0.053
+        }
+      },
+      "window_end_utc": "2026-08-29T00:00:00Z"
+    },
+    "2026-08-29": {
+      "accounting": null,
+      "expected_count": 2.1607113650903704,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@c45bab24615a",
+      "target_snapshot_date": "2026-10-14",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1607113650903704,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11524311194557436
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-30T00:00:00Z"
+    },
+    "2026-08-30": {
+      "accounting": null,
+      "expected_count": 2.160606017809518,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@487b05ff2371",
+      "target_snapshot_date": "2026-10-15",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.160606017809518,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11525525313356422
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-08-31T00:00:00Z"
+    },
+    "2026-08-31": {
+      "accounting": null,
+      "expected_count": 2.160606017809518,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@78a6d8dc5fad",
+      "target_snapshot_date": "2026-10-16",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.65521640091726,
+          "quantile": 0.591
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.629317856546964,
+          "quantile": 0.517
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6357235533618977,
+            0.6332947912621087
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -12.633481296613226,
+          "quantile": 0.675
+        }
+      },
+      "window_end_utc": "2026-09-01T00:00:00Z"
+    },
+    "2026-09-01": {
+      "accounting": null,
+      "expected_count": 2.1590453063312465,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@f238e9515b68",
+      "target_snapshot_date": "2026-10-17",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.482646551974927,
+          "quantile": 0.511
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.629694841963209,
+          "quantile": 0.871
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6353347402002603,
+            0.6337146755630456
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.460649953802815,
+          "quantile": 0.321
+        }
+      },
+      "window_end_utc": "2026-09-02T00:00:00Z"
+    },
+    "2026-09-02": {
+      "accounting": null,
+      "expected_count": 2.158995855295692,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 18,
+      "n_events_used": 16,
+      "observed_count": 16.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@18d1ff2f5fae",
+      "target_snapshot_date": "2026-10-18",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -147.74975438959746,
+          "quantile": 0.0
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -26.825113978349172,
+          "quantile": 0.032
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 16.0,
+          "quantile": [
+            1.4068913811726702e-09,
+            0.9999999998227243
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -97.76352753586589,
+          "quantile": 0.014
+        }
+      },
+      "window_end_utc": "2026-09-03T00:00:00Z"
+    },
+    "2026-09-04": {
+      "accounting": null,
+      "expected_count": 2.16365188484671,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 9,
+      "n_events_used": 4,
+      "observed_count": 4.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@dd83a86102a7",
+      "target_snapshot_date": "2026-10-20",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -42.209719993320476,
+          "quantile": 0.062
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -13.48295258020637,
+          "quantile": 0.029
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 4.0,
+          "quantile": [
+            0.17354813529276014,
+            0.9313762016521372
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -27.25309774595612,
+          "quantile": 0.325
+        }
+      },
+      "window_end_utc": "2026-09-05T00:00:00Z"
+    },
+    "2026-09-05": {
+      "accounting": null,
+      "expected_count": 2.165183912104072,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@c55c81a63792",
+      "target_snapshot_date": "2026-10-21",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -23.9886392323569,
+          "quantile": 0.358
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.828871898610178,
+          "quantile": 0.238
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6368621446864404,
+            0.6320634650751662
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.767005310804194,
+          "quantile": 0.056
+        }
+      },
+      "window_end_utc": "2026-09-06T00:00:00Z"
+    },
+    "2026-09-06": {
+      "accounting": null,
+      "expected_count": 2.166009384899275,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@93f43136b3ba",
+      "target_snapshot_date": "2026-10-22",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -17.1102734374499,
+          "quantile": 0.604
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.430885623473166,
+          "quantile": 0.951
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6370671540333248,
+            0.6318414813010371
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.97970985018675,
+          "quantile": 0.495
+        }
+      },
+      "window_end_utc": "2026-09-07T00:00:00Z"
+    },
+    "2026-09-07": {
+      "accounting": null,
+      "expected_count": 2.165943687338532,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@82466c1b6a4e",
+      "target_snapshot_date": "2026-10-23",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -30.379234108596982,
+          "quantile": 0.21
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.226474258402938,
+          "quantile": 0.329
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.368140852013086,
+            0.8260071124482917
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -21.713710880193357,
+          "quantile": 0.288
+        }
+      },
+      "window_end_utc": "2026-09-08T00:00:00Z"
+    },
+    "2026-09-08": {
+      "accounting": null,
+      "expected_count": 2.165943687338532,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@4415e70bb4a2",
+      "target_snapshot_date": "2026-10-24",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.808366284229354,
+          "quantile": 0.782
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.907344648407782,
+          "quantile": 0.29
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.885358302384131,
+            0.36294915887273294
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.507934098265211,
+          "quantile": 0.598
+        }
+      },
+      "window_end_utc": "2026-09-09T00:00:00Z"
+    },
+    "2026-09-09": {
+      "accounting": null,
+      "expected_count": 2.1661448247721022,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 10,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@17da3e731154",
+      "target_snapshot_date": "2026-10-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -32.43292217174211,
+          "quantile": 0.186
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.6286447701051205,
+          "quantile": 0.742
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3681949394612538,
+            0.8259680605128201
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -26.058453052773938,
+          "quantile": 0.027
+        }
+      },
+      "window_end_utc": "2026-09-10T00:00:00Z"
+    },
+    "2026-09-11": {
+      "accounting": null,
+      "expected_count": 2.1659384636071244,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@04c942fc358e",
+      "target_snapshot_date": "2026-10-27",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -13.497919855891222,
+          "quantile": 0.666
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.50659339485227,
+          "quantile": 0.168
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8853577035251304,
+            0.36295045596604064
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.598241735453367,
+          "quantile": 0.148
+        }
+      },
+      "window_end_utc": "2026-09-12T00:00:00Z"
+    },
+    "2026-09-12": {
+      "accounting": null,
+      "expected_count": 2.16624449348733,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@636c43e32ea3",
+      "target_snapshot_date": "2026-10-28",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -21.254777478264522,
+          "quantile": 0.441
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.2286125445900815,
+          "quantile": 0.352
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6371255274911629,
+            0.631778259141331
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.633321758123778,
+          "quantile": 0.287
+        }
+      },
+      "window_end_utc": "2026-09-13T00:00:00Z"
+    },
+    "2026-09-13": {
+      "accounting": null,
+      "expected_count": 2.165963999001864,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@7f8ecf2fe171",
+      "target_snapshot_date": "2026-10-29",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.759656596218182,
+          "quantile": 0.512
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.725457991907255,
+          "quantile": 0.837
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6370558846372503,
+            0.6318536859819981
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -16.334524118591688,
+          "quantile": 0.21
+        }
+      },
+      "window_end_utc": "2026-09-14T00:00:00Z"
+    },
+    "2026-09-14": {
+      "accounting": null,
+      "expected_count": 2.166056927442569,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@855a9c1378ae",
+      "target_snapshot_date": "2026-10-30",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -12.44713748358215,
+          "quantile": 0.702
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.9090569829319897,
+          "quantile": 0.833
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8853712836868802,
+            0.3629210413670018
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -10.144932003732139,
+          "quantile": 0.076
+        }
+      },
+      "window_end_utc": "2026-09-15T00:00:00Z"
+    },
+    "2026-09-15": {
+      "accounting": null,
+      "expected_count": 2.166056927442569,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@89c75e58a7ab",
+      "target_snapshot_date": "2026-10-31",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.889919739669988,
+          "quantile": 0.779
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.106838077519025,
+          "quantile": 0.242
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8853712836868802,
+            0.3629210413670018
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.389933165232944,
+          "quantile": 0.61
+        }
+      },
+      "window_end_utc": "2026-09-16T00:00:00Z"
+    },
+    "2026-09-16": {
+      "accounting": null,
+      "expected_count": 2.1652853772760077,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@e2a767577097",
+      "target_snapshot_date": "2026-11-01",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.414612605509223,
+          "quantile": 0.805
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.3082006011868255,
+          "quantile": 0.55
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8852828077542949,
+            0.36311265113749086
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.713678793798439,
+          "quantile": 0.57
+        }
+      },
+      "window_end_utc": "2026-09-17T00:00:00Z"
+    },
+    "2026-09-17": {
+      "accounting": null,
+      "expected_count": 2.1649698125732897,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@b5db13a8b0dc",
+      "target_snapshot_date": "2026-11-02",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1649698125732897,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11475339865480468
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-18T00:00:00Z"
+    },
+    "2026-09-18": {
+      "accounting": null,
+      "expected_count": 2.1646264291023165,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@4a3222c01cdf",
+      "target_snapshot_date": "2026-11-03",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.342946943337088,
+          "quantile": 0.756
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.908821113174043,
+          "quantile": 0.833
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8852071901586716,
+            0.3632763598947845
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.041747197558491,
+          "quantile": 0.269
+        }
+      },
+      "window_end_utc": "2026-09-19T00:00:00Z"
+    },
+    "2026-09-19": {
+      "accounting": null,
+      "expected_count": 2.163762495602372,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@0f327d422dbd",
+      "target_snapshot_date": "2026-11-04",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -12.303038001992674,
+          "quantile": 0.714
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.7076095637508093,
+          "quantile": 0.354
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.885107973952766,
+            0.3634910830520099
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.203514545106199,
+          "quantile": 0.233
+        }
+      },
+      "window_end_utc": "2026-09-20T00:00:00Z"
+    },
+    "2026-09-20": {
+      "accounting": null,
+      "expected_count": 2.163396950498408,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@746b34ea0c56",
+      "target_snapshot_date": "2026-11-05",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.163396950498408,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11493403194189696
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-21T00:00:00Z"
+    },
+    "2026-09-21": {
+      "accounting": null,
+      "expected_count": 2.1631334870791594,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@6d736ea18f2a",
+      "target_snapshot_date": "2026-11-06",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -22.122352927231077,
+          "quantile": 0.418
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.628069502161496,
+          "quantile": 0.259
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6363525195707832,
+            0.6326149198409332
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -16.10167693360402,
+          "quantile": 0.228
+        }
+      },
+      "window_end_utc": "2026-09-22T00:00:00Z"
+    },
+    "2026-09-22": {
+      "accounting": null,
+      "expected_count": 2.1631334870791594,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@4bfe6a671a26",
+      "target_snapshot_date": "2026-11-07",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1631334870791594,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11496431684424713
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-23T00:00:00Z"
+    },
+    "2026-09-23": {
+      "accounting": null,
+      "expected_count": 2.162000408132153,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@626354ac4d5b",
+      "target_snapshot_date": "2026-11-08",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.191497046282,
+          "quantile": 0.758
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.3082537201746565,
+          "quantile": 0.55
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8849053456813002,
+            0.36392934392955795
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.492276825967469,
+          "quantile": 0.39
+        }
+      },
+      "window_end_utc": "2026-09-24T00:00:00Z"
+    },
+    "2026-09-24": {
+      "accounting": null,
+      "expected_count": 2.161413993836414,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@8b7713980568",
+      "target_snapshot_date": "2026-11-09",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.375654362087598,
+          "quantile": 0.29
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.028268136690837,
+          "quantile": 0.6
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.36692256257382083,
+            0.8268857747562477
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -20.599733583004273,
+          "quantile": 0.415
+        }
+      },
+      "window_end_utc": "2026-09-25T00:00:00Z"
+    },
+    "2026-09-25": {
+      "accounting": null,
+      "expected_count": 2.1608350309550945,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@038757c54dd7",
+      "target_snapshot_date": "2026-11-10",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -13.600820165254135,
+          "quantile": 0.668
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.507921782979908,
+          "quantile": 0.444
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8847711388123336,
+            0.36421942101903776
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -10.702558086714296,
+          "quantile": 0.035
+        }
+      },
+      "window_end_utc": "2026-09-26T00:00:00Z"
+    },
+    "2026-09-26": {
+      "accounting": null,
+      "expected_count": 2.1612538293645294,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@ac08f6d9e24b",
+      "target_snapshot_date": "2026-11-11",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1612538293645294,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.115180613627586
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-27T00:00:00Z"
+    },
+    "2026-09-27": {
+      "accounting": null,
+      "expected_count": 2.160729088977498,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@e73215b32413",
+      "target_snapshot_date": "2026-11-12",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -32.32477356832159,
+          "quantile": 0.186
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.52012740693591,
+          "quantile": 0.28
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3667383169882932,
+            0.8270184973865733
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -24.056727638764908,
+          "quantile": 0.108
+        }
+      },
+      "window_end_utc": "2026-09-28T00:00:00Z"
+    },
+    "2026-09-28": {
+      "accounting": null,
+      "expected_count": 2.16024043900773,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@292dd7bed84f",
+      "target_snapshot_date": "2026-11-13",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.16024043900773,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11529739571365208
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-09-29T00:00:00Z"
+    },
+    "2026-09-29": {
+      "accounting": null,
+      "expected_count": 2.160275635403223,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@7a47e03c100d",
+      "target_snapshot_date": "2026-11-14",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -19.658242956829696,
+          "quantile": 0.503
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.124514834518864,
+          "quantile": 0.682
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6356412738402122,
+            0.6333836712808292
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -15.834482590303201,
+          "quantile": 0.258
+        }
+      },
+      "window_end_utc": "2026-09-30T00:00:00Z"
+    },
+    "2026-09-30": {
+      "accounting": null,
+      "expected_count": 2.159949443780579,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 9,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@b905209ddc8e",
+      "target_snapshot_date": "2026-11-15",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -20.850032975787474,
+          "quantile": 0.456
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.5237584648237545,
+          "quantile": 0.544
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6355600236801717,
+            0.6334714260254093
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -16.62705315703334,
+          "quantile": 0.174
+        }
+      },
+      "window_end_utc": "2026-10-01T00:00:00Z"
+    },
+    "2026-10-01": {
+      "accounting": null,
+      "expected_count": 2.1601458456054217,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@7ff67f201376",
+      "target_snapshot_date": "2026-11-16",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.323646028072318,
+          "quantile": 0.799
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.7087808046707993,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8846916973975584,
+            0.36439105343291883
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.22489511832634,
+          "quantile": 0.462
+        }
+      },
+      "window_end_utc": "2026-10-02T00:00:00Z"
+    },
+    "2026-10-02": {
+      "accounting": null,
+      "expected_count": 2.159792265255694,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@e38e281f239b",
+      "target_snapshot_date": "2026-11-17",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.446415392988467,
+          "quantile": 0.273
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.426731311392473,
+          "quantile": 0.061
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6355208674386172,
+            0.6335137122378409
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -20.320474361817208,
+          "quantile": 0.004
+        }
+      },
+      "window_end_utc": "2026-10-03T00:00:00Z"
+    },
+    "2026-10-03": {
+      "accounting": null,
+      "expected_count": 2.159439983188043,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@ef8e76b4051a",
+      "target_snapshot_date": "2026-11-18",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -13.775076033398957,
+          "quantile": 0.662
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.5070020738646575,
+          "quantile": 0.168
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8846102768678741,
+            0.36456690491263655
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.878482897384247,
+          "quantile": 0.129
+        }
+      },
+      "window_end_utc": "2026-10-04T00:00:00Z"
+    },
+    "2026-10-04": {
+      "accounting": null,
+      "expected_count": 2.159271393743197,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@0cfd50909194",
+      "target_snapshot_date": "2026-11-19",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -22.376045852871698,
+          "quantile": 0.402
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.030318542037558,
+          "quantile": 0.756
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6353910845433237,
+            0.6336538473837086
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.953408889011513,
+          "quantile": 0.062
+        }
+      },
+      "window_end_utc": "2026-10-05T00:00:00Z"
+    },
+    "2026-10-05": {
+      "accounting": null,
+      "expected_count": 2.1589344387840836,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@7930afdfe3f7",
+      "target_snapshot_date": "2026-11-20",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1589344387840836,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.1154480725087874
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-06T00:00:00Z"
+    },
+    "2026-10-06": {
+      "accounting": null,
+      "expected_count": 2.1590125791876167,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@730bce818e3d",
+      "target_snapshot_date": "2026-11-21",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -25.857771807091076,
+          "quantile": 0.313
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.029444789036081,
+          "quantile": 0.903
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.36627651920746773,
+            0.8273509719031253
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -20.079740821151884,
+          "quantile": 0.478
+        }
+      },
+      "window_end_utc": "2026-10-07T00:00:00Z"
+    },
+    "2026-10-07": {
+      "accounting": null,
+      "expected_count": 2.1584358316593426,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@d06700da7465",
+      "target_snapshot_date": "2026-11-22",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -28.514069688286135,
+          "quantile": 0.247
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.829687160448417,
+          "quantile": 0.944
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3661213419558007,
+            0.8274626335327881
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -22.242424386255102,
+          "quantile": 0.254
+        }
+      },
+      "window_end_utc": "2026-10-08T00:00:00Z"
+    },
+    "2026-10-08": {
+      "accounting": null,
+      "expected_count": 2.1583805140840258,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@1f347eaef413",
+      "target_snapshot_date": "2026-11-23",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -13.519387682619408,
+          "quantile": 0.664
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.7065274572755165,
+          "quantile": 0.14
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8844879602373905,
+            0.36483097552832483
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.423837889745705,
+          "quantile": 0.178
+        }
+      },
+      "window_end_utc": "2026-10-09T00:00:00Z"
+    },
+    "2026-10-09": {
+      "accounting": null,
+      "expected_count": 2.1583463811575854,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@bd5cf1661050",
+      "target_snapshot_date": "2026-11-24",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1583463811575854,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11551598259385544
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-10T00:00:00Z"
+    },
+    "2026-10-10": {
+      "accounting": null,
+      "expected_count": 2.1581057446724565,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@02da72b9c64b",
+      "target_snapshot_date": "2026-11-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -18.823837041446676,
+          "quantile": 0.531
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.42847517072479,
+          "quantile": 0.299
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6351005142032466,
+            0.6339674728107163
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.00312913755728,
+          "quantile": 0.621
+        }
+      },
+      "window_end_utc": "2026-10-11T00:00:00Z"
+    },
+    "2026-10-11": {
+      "accounting": null,
+      "expected_count": 2.157105818968792,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@bb4f31f8334d",
+      "target_snapshot_date": "2026-11-26",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -14.15103360839857,
+          "quantile": 0.658
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.105884582583007,
+          "quantile": 0.1
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8843406237199349,
+            0.3651488898720945
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.656810631450464,
+          "quantile": 0.142
+        }
+      },
+      "window_end_utc": "2026-10-12T00:00:00Z"
+    },
+    "2026-10-12": {
+      "accounting": null,
+      "expected_count": 2.1572303017136925,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@e10e6443d057",
+      "target_snapshot_date": "2026-11-27",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.581287029968378,
+          "quantile": 0.728
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.306809279597996,
+          "quantile": 0.211
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8843550204204788,
+            0.36511783376952567
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.88607257981891,
+          "quantile": 0.546
+        }
+      },
+      "window_end_utc": "2026-10-13T00:00:00Z"
+    },
+    "2026-10-13": {
+      "accounting": null,
+      "expected_count": 2.157006733382517,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@b8b90e1b21b6",
+      "target_snapshot_date": "2026-11-28",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.157006733382517,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11567083702495996
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-14T00:00:00Z"
+    },
+    "2026-10-14": {
+      "accounting": null,
+      "expected_count": 2.1565047592477464,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@52f0f1ed1d66",
+      "target_snapshot_date": "2026-11-29",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1565047592477464,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11572891536898747
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-15T00:00:00Z"
+    },
+    "2026-10-15": {
+      "accounting": null,
+      "expected_count": 2.155928788318584,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@15d3eb684ed6",
+      "target_snapshot_date": "2026-11-30",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.155928788318584,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11579559105968994
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-16T00:00:00Z"
+    },
+    "2026-10-16": {
+      "accounting": null,
+      "expected_count": 2.1553390141222053,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@8d1065f2774e",
+      "target_snapshot_date": "2026-12-01",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -24.11479970043706,
+          "quantile": 0.351
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.027320887733559,
+          "quantile": 0.195
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6344101019474195,
+            0.6347119864741886
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -18.388594309543254,
+          "quantile": 0.046
+        }
+      },
+      "window_end_utc": "2026-10-17T00:00:00Z"
+    },
+    "2026-10-17": {
+      "accounting": null,
+      "expected_count": 2.154412573751322,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 12,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@4f38473472cb",
+      "target_snapshot_date": "2026-12-02",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.308735333935093,
+          "quantile": 0.75
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.1085561396710126,
+          "quantile": 0.676
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8840287048093998,
+            0.3658213117434555
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.813284719323327,
+          "quantile": 0.311
+        }
+      },
+      "window_end_utc": "2026-10-18T00:00:00Z"
+    },
+    "2026-10-18": {
+      "accounting": null,
+      "expected_count": 2.154822972454034,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@909ce8d64ccc",
+      "target_snapshot_date": "2026-12-03",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -23.07394300495229,
+          "quantile": 0.374
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.228499748145563,
+          "quantile": 0.352
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6342812151050148,
+            0.6348508672655977
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -17.453448707769542,
+          "quantile": 0.093
+        }
+      },
+      "window_end_utc": "2026-10-19T00:00:00Z"
+    },
+    "2026-10-19": {
+      "accounting": null,
+      "expected_count": 2.153874515932909,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@f09850dd7312",
+      "target_snapshot_date": "2026-12-04",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -32.679931038654885,
+          "quantile": 0.182
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -7.826914439066705,
+          "quantile": 0.419
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3648938639746315,
+            0.8283448444813512
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -25.102420494422578,
+          "quantile": 0.056
+        }
+      },
+      "window_end_utc": "2026-10-20T00:00:00Z"
+    },
+    "2026-10-20": {
+      "accounting": null,
+      "expected_count": 2.153874515932909,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@b0197b1cf622",
+      "target_snapshot_date": "2026-12-05",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.885309568657751,
+          "quantile": 0.772
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.9090120657025995,
+          "quantile": 0.833
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8839662887570944,
+            0.3659557648781179
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.589691307760917,
+          "quantile": 0.355
+        }
+      },
+      "window_end_utc": "2026-10-21T00:00:00Z"
+    },
+    "2026-10-21": {
+      "accounting": null,
+      "expected_count": 2.1541638843412843,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@56617f50c578",
+      "target_snapshot_date": "2026-12-06",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1541638843412843,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11600013961008467
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-22T00:00:00Z"
+    },
+    "2026-10-22": {
+      "accounting": null,
+      "expected_count": 2.1539698005395858,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@f348a81eb5c0",
+      "target_snapshot_date": "2026-12-07",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1539698005395858,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.116022655543096
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-10-23T00:00:00Z"
+    },
+    "2026-10-23": {
+      "accounting": null,
+      "expected_count": 2.1532153039883575,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@2d5b87932621",
+      "target_snapshot_date": "2026-12-08",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.41861051008709,
+          "quantile": 0.28
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.324132639495445,
+          "quantile": 0.833
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3647164326626333,
+            0.828472213247472
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -21.343622660859094,
+          "quantile": 0.331
+        }
+      },
+      "window_end_utc": "2026-10-24T00:00:00Z"
+    },
+    "2026-10-24": {
+      "accounting": null,
+      "expected_count": 2.152454341559741,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@a4b40aef0420",
+      "target_snapshot_date": "2026-12-09",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -14.690872850196369,
+          "quantile": 0.648
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.304600412998259,
+          "quantile": 0.077
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.88380138358463,
+            0.366310832801868
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -10.000426840914205,
+          "quantile": 0.086
+        }
+      },
+      "window_end_utc": "2026-10-25T00:00:00Z"
+    },
+    "2026-10-25": {
+      "accounting": null,
+      "expected_count": 2.1525955838832047,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@55e67e0a7fd9",
+      "target_snapshot_date": "2026-12-10",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -27.176445081800622,
+          "quantile": 0.285
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -6.229497508638929,
+          "quantile": 0.839
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3645496232532086,
+            0.8285919215425626
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -20.502701344227017,
+          "quantile": 0.428
+        }
+      },
+      "window_end_utc": "2026-10-26T00:00:00Z"
+    },
+    "2026-10-26": {
+      "accounting": null,
+      "expected_count": 2.1522552298270083,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@9450e2654504",
+      "target_snapshot_date": "2026-12-11",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -36.49614017446887,
+          "quantile": 0.127
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -12.512630234535965,
+          "quantile": 0.018
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3644580073902466,
+            0.8286576536462451
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -24.23227686812028,
+          "quantile": 0.085
+        }
+      },
+      "window_end_utc": "2026-10-27T00:00:00Z"
+    },
+    "2026-10-27": {
+      "accounting": null,
+      "expected_count": 2.1522552298270083,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 8,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@eaff76437a65",
+      "target_snapshot_date": "2026-12-12",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -20.129707571004705,
+          "quantile": 0.492
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -4.232195759494292,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6336393642667917,
+            0.6355419926097534
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -16.505700332419014,
+          "quantile": 0.18
+        }
+      },
+      "window_end_utc": "2026-10-28T00:00:00Z"
+    },
+    "2026-10-28": {
+      "accounting": null,
+      "expected_count": 2.152929855822883,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@b3457575019e",
+      "target_snapshot_date": "2026-12-13",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -10.775822142592277,
+          "quantile": 0.774
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.1090063205783136,
+          "quantile": 0.676
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8838566245491187,
+            0.36619191601512996
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.280715604304016,
+          "quantile": 0.435
+        }
+      },
+      "window_end_utc": "2026-10-29T00:00:00Z"
+    },
+    "2026-10-29": {
+      "accounting": null,
+      "expected_count": 2.1526598879311836,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@3d490292416c",
+      "target_snapshot_date": "2026-12-14",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.011657871568168,
+          "quantile": 0.761
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.507990699491213,
+          "quantile": 0.444
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8838252653341133,
+            0.36625942597218947
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.117711518814293,
+          "quantile": 0.479
+        }
+      },
+      "window_end_utc": "2026-10-30T00:00:00Z"
+    },
+    "2026-10-30": {
+      "accounting": null,
+      "expected_count": 2.1522601734233087,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@5f9820136208",
+      "target_snapshot_date": "2026-12-15",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -18.042045412658787,
+          "quantile": 0.574
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.524574266627773,
+          "quantile": 0.545
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6336406008507995,
+            0.6355406618860262
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -13.818806497773506,
+          "quantile": 0.534
+        }
+      },
+      "window_end_utc": "2026-10-31T00:00:00Z"
+    },
+    "2026-10-31": {
+      "accounting": null,
+      "expected_count": 2.151860991224665,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 6,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@bb3e01100541",
+      "target_snapshot_date": "2026-12-16",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.151860991224665,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11626758336211249
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-01T00:00:00Z"
+    },
+    "2026-11-01": {
+      "accounting": null,
+      "expected_count": 2.1517976818249887,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 4,
+      "n_events_used": 2,
+      "observed_count": 2.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@74d2fa052f6d",
+      "target_snapshot_date": "2026-12-17",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -22.28335064725121,
+          "quantile": 0.398
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -5.524456733712247,
+          "quantile": 0.545
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 2.0,
+          "quantile": [
+            0.6335248997037196,
+            0.635665157993212
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -18.06026193775034,
+          "quantile": 0.06
+        }
+      },
+      "window_end_utc": "2026-11-02T00:00:00Z"
+    },
+    "2026-11-02": {
+      "accounting": null,
+      "expected_count": 2.151266670953718,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 10,
+      "n_events_used": 3,
+      "observed_count": 3.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@79e4acff95d1",
+      "target_snapshot_date": "2026-12-18",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -29.768875391907862,
+          "quantile": 0.226
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -8.120809293532908,
+          "quantile": 0.349
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 3.0,
+          "quantile": [
+            0.3641918964852662,
+            0.8288485226636721
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -21.89644332979273,
+          "quantile": 0.289
+        }
+      },
+      "window_end_utc": "2026-11-03T00:00:00Z"
+    },
+    "2026-11-03": {
+      "accounting": null,
+      "expected_count": 2.1514579005334684,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@9e340e1988ee",
+      "target_snapshot_date": "2026-12-19",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1514579005334684,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.1163144591896238
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-04T00:00:00Z"
+    },
+    "2026-11-04": {
+      "accounting": null,
+      "expected_count": 2.151602159241094,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@4ac273cc62ea",
+      "target_snapshot_date": "2026-12-20",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.731953487233628,
+          "quantile": 0.731
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.7094112905284584,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8837023189737099,
+            0.36652402263718803
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -9.637152792431875,
+          "quantile": 0.143
+        }
+      },
+      "window_end_utc": "2026-11-05T00:00:00Z"
+    },
+    "2026-11-05": {
+      "accounting": null,
+      "expected_count": 2.1508636387668245,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 7,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@90e9f3a421c5",
+      "target_snapshot_date": "2026-12-21",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1508636387668245,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.1163836009677509
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-06T00:00:00Z"
+    },
+    "2026-11-06": {
+      "accounting": null,
+      "expected_count": 2.150469170019681,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@02acb60de238",
+      "target_snapshot_date": "2026-12-22",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.150469170019681,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11642951971717307
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-07T00:00:00Z"
+    },
+    "2026-11-07": {
+      "accounting": null,
+      "expected_count": 2.1498213992058384,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 3,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@ff65d7dfe909",
+      "target_snapshot_date": "2026-12-23",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -9.459379906042747,
+          "quantile": 0.832
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -2.908929579268676,
+          "quantile": 0.833
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8834950362054869,
+            0.36696982807365897
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -7.166013696120469,
+          "quantile": 0.663
+        }
+      },
+      "window_end_utc": "2026-11-08T00:00:00Z"
+    },
+    "2026-11-08": {
+      "accounting": null,
+      "expected_count": 2.1492683230941676,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 5,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@bc13a22140b1",
+      "target_snapshot_date": "2026-12-24",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.1492683230941676,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.1165694177292018
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-09T00:00:00Z"
+    },
+    "2026-11-09": {
+      "accounting": null,
+      "expected_count": 2.1489774820232013,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 1,
+      "observed_count": 1.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@f6be0b6f46ad",
+      "target_snapshot_date": "2026-12-25",
+      "tests": {
+        "L": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -11.542759552874369,
+          "quantile": 0.737
+        },
+        "M": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": -3.5079178949699314,
+          "quantile": 0.444
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 1.0,
+          "quantile": [
+            0.8833966741658081,
+            0.3671812473808842
+          ]
+        },
+        "S": {
+          "applicable": true,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": -8.650856315135478,
+          "quantile": 0.368
+        }
+      },
+      "window_end_utc": "2026-11-10T00:00:00Z"
+    },
+    "2026-11-10": {
+      "accounting": null,
+      "expected_count": 2.147636387419552,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 2,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@a0bdaf813106",
+      "target_snapshot_date": "2026-12-26",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.147636387419552,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11675980682969193
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-11T00:00:00Z"
+    },
+    "2026-11-11": {
+      "accounting": null,
+      "expected_count": 2.147449334959861,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "reconstructed",
+      "provenance_detail": "site/baseline/daily/shallow.json@c79a35253fd8",
+      "target_snapshot_date": "2026-12-27",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.147449334959861,
+          "quantile": null
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": null
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11678164908151217
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": null
+        }
+      },
+      "window_end_utc": "2026-11-12T00:00:00Z"
+    }
+  }
+}
