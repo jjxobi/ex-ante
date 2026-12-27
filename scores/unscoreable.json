@@ -1,0 +1,69 @@
+{
+  "note": "Windows that can never be scored, acknowledged so the scoring health check can tell a known permanent failure from a new one. Following tests/expected_skips.txt: this set is pinned, and eq.health.check_scoring fails if the actual set differs in EITHER direction. A window listed here that acquires a score is a failure too, because this file would then be understating the record.",
+  "windows": [
+    {
+      "horizon": "daily",
+      "model": "adaptive",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-19, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-18T23:58:42Z and 2026-10-20T00:57:03Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "deep",
+      "target_snapshot_date": "2026-10-19",
+      "window_start_utc": "2026-09-03T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "adaptive",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-19, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-18T23:58:42Z and 2026-10-20T00:57:03Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "shallow",
+      "target_snapshot_date": "2026-10-19",
+      "window_start_utc": "2026-09-03T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "baseline",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-19, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-18T23:58:42Z and 2026-10-20T00:57:03Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "deep",
+      "target_snapshot_date": "2026-10-19",
+      "window_start_utc": "2026-09-03T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "baseline",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-19, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-18T23:58:42Z and 2026-10-20T00:57:03Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "shallow",
+      "target_snapshot_date": "2026-10-19",
+      "window_start_utc": "2026-09-03T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "adaptive",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-26, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-25T23:55:42Z and 2026-10-27T01:15:34Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "deep",
+      "target_snapshot_date": "2026-10-26",
+      "window_start_utc": "2026-09-10T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "adaptive",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-26, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-25T23:55:42Z and 2026-10-27T01:15:34Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "shallow",
+      "target_snapshot_date": "2026-10-26",
+      "window_start_utc": "2026-09-10T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "baseline",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-26, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-25T23:55:42Z and 2026-10-27T01:15:34Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "deep",
+      "target_snapshot_date": "2026-10-26",
+      "window_start_utc": "2026-09-10T00:00:00Z"
+    },
+    {
+      "horizon": "daily",
+      "model": "baseline",
+      "reason": "No forecast run occurred on the T+45 date 2026-10-26, so no catalogue snapshot carrying that date was ever taken. GitHub Actions cron drift put the surrounding runs at 2026-10-25T23:55:42Z and 2026-10-27T01:15:34Z, straddling the UTC midnight boundary and skipping the calendar date entirely. D7 refuses to substitute a nearby snapshot, because a frozen evaluation catalogue taken on a different date would mean something different for this window than for every other one. The catalogue as it stood at T+45 for this window therefore does not exist anywhere and cannot be reconstructed, so the score cannot be produced now or later. The forecast stands and the evaluation is permanently owed, per D7.2.",
+      "stratum": "shallow",
+      "target_snapshot_date": "2026-10-26",
+      "window_start_utc": "2026-09-10T00:00:00Z"
+    }
+  ]
+}
