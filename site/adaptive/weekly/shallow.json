@@ -1,12 +1,66 @@
 {
+  "aggregates": {
+    "adaptive/weekly/shallow": {
+      "counts": {
+        "difference": -45.527834008507654,
+        "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+        "observed": 151.0,
+        "pct_over_prediction": 30.150883449342817,
+        "predicted": 196.52783400850765,
+        "ratio": 0.7683390027768954
+      },
+      "empty_windows": {
+        "count": 0,
+        "share": 0.0
+      },
+      "rejection_reference": 0.05,
+      "tests": {
+        "L": {
+          "applicable": 13,
+          "criterion": "quantile strictly below 0.05, per D13.4b",
+          "rejected": 1,
+          "rejection_rate": 0.07692307692307693
+        },
+        "M": {
+          "applicable": 13,
+          "criterion": "quantile strictly below 0.05, per D13.4b",
+          "rejected": 0,
+          "rejection_rate": 0.0
+        },
+        "N": {
+          "applicable": 13,
+          "criterion": "none applied: the N test returns a two-sided (lower, upper) quantile pair and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial test only. The predicted-against-observed counts are the same question asked over the whole record, and are reported above instead.",
+          "rejected": null,
+          "rejection_rate": null
+        },
+        "S": {
+          "applicable": 13,
+          "criterion": "quantile strictly below 0.05, per D13.4b",
+          "rejected": 9,
+          "rejection_rate": 0.6923076923076923
+        }
+      },
+      "windows_awaiting_score": 7,
+      "windows_never_published": 0,
+      "windows_scored": 13,
+      "windows_scoring_failed": 0,
+      "windows_total": 20
+    }
+  },
   "anchor_notes": {
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-27T01:15:54Z",
+  "generated_at_utc": "2026-12-27T07:01:21Z",
   "scoreboards": {
     "adaptive/weekly/shallow": [
       {
+        "counts": {
+          "actual": 14.0,
+          "difference": -1.1413809470158132,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.141380947015813
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -23,14 +77,53 @@
           "sha256": "e4a430381a36a705fa38cc6fcbc8719e1034d0cc70ccb1c18ae3e75ab1221045"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-01. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 30,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -121.36125976356374,
+            "quantile": 0.373,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -19.784703889255212,
+            "quantile": 0.301,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 14.0,
+            "quantile": [
+              0.6501699799599903,
+              0.45124223313831585
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -88.49706579968378,
+            "quantile": 0.01,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-08-17T00:00:00Z",
         "window_start_utc": "2026-08-10T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 9.0,
+          "difference": -6.135935654092773,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.135935654092773
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -47,14 +140,53 @@
           "sha256": "be8039fab002fa7793f72a9b5fb11f5968c8840c99355d940c56d3c1c7b30e23"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-08. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 24,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -73.83917697873946,
+            "quantile": 0.941,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -10.879059668519366,
+            "quantile": 0.984,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 9.0,
+            "quantile": [
+              0.9651143134558111,
+              0.06556651547883813
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -52.80722665581179,
+            "quantile": 0.309,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-08-24T00:00:00Z",
         "window_start_utc": "2026-08-17T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 10.0,
+          "difference": -5.123725396176642,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.123725396176642
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -71,14 +203,53 @@
           "sha256": "efab191815388dbb847e73b58c0c33cb83d6250fe5ca0a00936e625fa74a48e7"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-15. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 23,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -95.50901379079376,
+            "quantile": 0.749,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -15.331021916661127,
+            "quantile": 0.502,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 10.0,
+            "quantile": [
+              0.9340579353545999,
+              0.11257302007110156
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -68.24465345014204,
+            "quantile": 0.01,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-08-31T00:00:00Z",
         "window_start_utc": "2026-08-24T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 35.0,
+          "difference": 19.875757875333377,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.124242124666623
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -95,14 +266,53 @@
           "sha256": "089307baf6587564e6168793d1996ecbaa794700c99cbf664c3e22ce41738bf0"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-22. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 53,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -269.7690235807941,
+            "quantile": 0.0,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -31.881287135895434,
+            "quantile": 0.168,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 35.0,
+            "quantile": [
+              8.650604261473127e-06,
+              0.9999964306298208
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -198.46136234643245,
+            "quantile": 0.0,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-09-07T00:00:00Z",
         "window_start_utc": "2026-08-31T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 15.0,
+          "difference": -0.16160581136972318,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.161605811369723
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -119,14 +329,53 @@
           "sha256": "21b19420dfc33e96edfc2bed8e496f90924b537995a39c099170b8d84a689067"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-29. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 41,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -129.22157165305356,
+            "quantile": 0.298,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -18.265606945801906,
+            "quantile": 0.594,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 15.0,
+            "quantile": [
+              0.5508072438909538,
+              0.5515401210630438
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -93.48221447530179,
+            "quantile": 0.008,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-09-14T00:00:00Z",
         "window_start_utc": "2026-09-07T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 5.0,
+          "difference": -10.162398492097987,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.162398492097987
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -143,14 +392,53 @@
           "sha256": "1caf48654844d97c93784eba73a50cd942d2b7db4596d14d0b62df69f2ee6250"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-11-05. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 27,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -51.915279289777175,
+            "quantile": 0.998,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -9.58680472222346,
+            "quantile": 0.656,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 5.0,
+            "quantile": [
+              0.9992421417126639,
+              0.0024945082385002143
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -35.358937029573966,
+            "quantile": 0.146,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-09-21T00:00:00Z",
         "window_start_utc": "2026-09-14T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 10.0,
+          "difference": -5.141934409554114,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.141934409554114
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -167,14 +455,53 @@
           "sha256": "e0f93e978314b19a4e31ae0bcc6fc5d514fe8a29c3935ef0055b3ced08e6eb2b"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-11-12. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 35,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -91.50278338082404,
+            "quantile": 0.815,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -15.736373290965458,
+            "quantile": 0.442,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 10.0,
+            "quantile": [
+              0.9346173076643285,
+              0.11172653209592484
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -64.92550773059155,
+            "quantile": 0.049,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-09-28T00:00:00Z",
         "window_start_utc": "2026-09-21T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 10.0,
+          "difference": -5.121683073054109,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.12168307305411
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -191,14 +518,53 @@
           "sha256": "cdd6b1c5855848464d78020cd8140b934f789cbbac7fbaae894f0f54a512cd74"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-11-19. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 34,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -97.15531296307663,
+            "quantile": 0.743,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -15.63074786916254,
+            "quantile": 0.459,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 10.0,
+            "quantile": [
+              0.9339949383998629,
+              0.11266828850163206
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -71.38367796100528,
+            "quantile": 0.005,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-10-05T00:00:00Z",
         "window_start_utc": "2026-09-28T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 10.0,
+          "difference": -5.112541071488586,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.112541071488586
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -215,14 +581,53 @@
           "sha256": "864ad3f72cfd494c5e35b4ec8af161d7374844d226a8438062a3caf191c571cb"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-11-26. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 27,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -85.65599775864973,
+            "quantile": 0.883,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -14.438054359861473,
+            "quantile": 0.62,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 10.0,
+            "quantile": [
+              0.9337123075358371,
+              0.11309554466663574
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -59.288391345634444,
+            "quantile": 0.236,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-10-12T00:00:00Z",
         "window_start_utc": "2026-10-05T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 6.0,
+          "difference": -9.100612111995847,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.100612111995847
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -239,14 +644,53 @@
           "sha256": "510aa809cd499cc40b18db9741c3f4f5ef2a44a8b6f2b663ed26a021fdb8a633"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-12-03. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 34,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -65.04806264505835,
+            "quantile": 0.974,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -12.69355948278274,
+            "quantile": 0.298,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 6.0,
+            "quantile": [
+              0.997395939238724,
+              0.007159416546039194
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -44.73433628140826,
+            "quantile": 0.022,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-10-19T00:00:00Z",
         "window_start_utc": "2026-10-12T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 11.0,
+          "difference": -4.077121611530361,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.07712161153036
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -263,14 +707,53 @@
           "sha256": "910d74473fc03880ed5d52b8bb9e4da5bf17ef49569507e7ccdeb3695f9dbb9a"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-12-10. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 21,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -96.06696304269192,
+            "quantile": 0.756,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -15.283130577098909,
+            "quantile": 0.641,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 11.0,
+            "quantile": [
+              0.8852365892228712,
+              0.1796920617269877
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -69.36232621170022,
+            "quantile": 0.045,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-10-26T00:00:00Z",
         "window_start_utc": "2026-10-19T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 11.0,
+          "difference": -4.0657866087890575,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.065786608789058
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -287,14 +770,53 @@
           "sha256": "8da9191e62f878b8012e6f8fdc9f8d5cc932468a44ccf688df3d1d9028d07470"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-12-17. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 35,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -99.71185693395138,
+            "quantile": 0.729,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -18.88899467215074,
+            "quantile": 0.172,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 11.0,
+            "quantile": [
+              0.8846986156296349,
+              0.18042915648923608
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -71.0138559963225,
+            "quantile": 0.028,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-02T00:00:00Z",
         "window_start_utc": "2026-10-26T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 5.0,
+          "difference": -10.058866696676024,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.058866696676024
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -311,10 +833,43 @@
           "sha256": "c547e74656c24cedb8a94c5bdfd9e110d95a512bf4cebebf04c88a3ca49a1873"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-12-24. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-27']",
-        "state": "SCORING_FAILED",
-        "state_label": "scoring failed",
+        "n_events": 40,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -49.94586680596103,
+            "quantile": 0.994,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -10.08691861134887,
+            "quantile": 0.554,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 5.0,
+            "quantile": [
+              0.9991805346934974,
+              0.002680684353213707
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -34.057296677800096,
+            "quantile": 0.238,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-09T00:00:00Z",
         "window_start_utc": "2026-11-02T00:00:00Z"
       },
