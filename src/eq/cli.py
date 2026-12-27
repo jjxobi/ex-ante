@@ -67,7 +67,11 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser(
         "health",
-        help="exit non-zero if the newest published forecast is more than 48 hours old",
+        help=(
+            "exit non-zero if the newest published forecast is more than 48 "
+            "hours old, OR if any window past its T+45 freeze has no committed "
+            "score"
+        ),
     )
 
     args = parser.parse_args(argv)
@@ -114,11 +118,21 @@ def main(argv: list[str] | None = None) -> int:
         events = storage.read_parquet(newest)
         cycle = publish.publish_cycle(events, input_catalogue_path=newest)
         for published in cycle.published:
+            # "retained" is the normal steady state for roughly half a cycle
+            # once the lookahead has been running, and it is a different event
+            # from a write: it means an earlier, longer-lead commitment to this
+            # window already stood and was kept. Printing both as "published"
+            # hid the lead-shortening refresh for four months.
+            verb = "retained " if published.retained else "published"
             print(
-                f"published {published.model}/{published.horizon}/{published.stratum} "
+                f"{verb} {published.model}/{published.horizon}/{published.stratum} "
                 f"window {published.window_start.date().isoformat()} -> "
                 f"{published.forecast_path}"
             )
+        print(
+            f"{len(cycle.written)} written, {len(cycle.retained)} retained "
+            f"(an earlier commitment with a longer lead already stood)"
+        )
         return 0
 
     if args.command == "render":
@@ -146,9 +160,13 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "health":
-        check = health.check_health()
-        print(json.dumps(health.to_json(check), indent=2))
-        return 0 if check.healthy else 1
+        # Both checks, not just freshness. A pipeline that publishes perfectly
+        # and scores nothing is not healthy, and for four months this command
+        # reported that it was: the record said "scoring failed" for 436 of
+        # 652 windows while every run exited zero.
+        report = health.check_all()
+        print(json.dumps(health.report_to_json(report), indent=2))
+        return 0 if report.healthy else 1
 
     return 2
 

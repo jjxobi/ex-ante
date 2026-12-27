@@ -80,7 +80,7 @@ def _is_full_run(config) -> bool:
     )
 
 
-def pytest_sessionfinish(session, exitstatus):
+def _check_skip_set(session, exitstatus):
     config = session.config
     if not _is_full_run(config) or not EXPECTED_SKIPS_FILE.exists():
         return
@@ -131,3 +131,71 @@ SAMPLE_ROWS = [
 @pytest.fixture
 def sample_csv() -> str:
     return SAMPLE_HEADER + "\n" + "\n".join(SAMPLE_ROWS) + "\n"
+
+
+# --------------------------------------------------------------------------
+# Committed-output interlock
+#
+# A test that writes into the repository's own committed output directories
+# does not fail. It passes, and leaves a file behind that looks exactly like a
+# real published artifact. One did: giving build_scoreboard a scores directory
+# it could default to put a genuine-looking score for window 2026-07-20 into
+# scores/, from a fixture, on a plain pytest run.
+#
+# That matters more here than in most projects. These four directories are the
+# public record: a stray file in forecasts/ is an unpublished forecast that
+# claims to have been published, and the history audit would have to call it
+# what it looks like. So the suite refuses to end having added anything to
+# them, and names what appeared.
+#
+# Tests that need these paths pass an explicit tmp_path directory, which every
+# writer in eq already accepts for exactly this reason.
+# --------------------------------------------------------------------------
+_COMMITTED_OUTPUT_DIRS = ("forecasts", "evaluation", "scores", "site")
+_committed_output_before: dict[str, set[str]] = {}
+
+
+def _committed_output_snapshot() -> dict[str, set[str]]:
+    root = Path(__file__).resolve().parent.parent
+    out = {}
+    for name in _COMMITTED_OUTPUT_DIRS:
+        directory = root / name
+        out[name] = (
+            {str(p.relative_to(root)) for p in directory.rglob("*") if p.is_file()}
+            if directory.exists()
+            else set()
+        )
+    return out
+
+
+def pytest_sessionstart(session):
+    _committed_output_before.update(_committed_output_snapshot())
+
+
+def pytest_sessionfinish(session, exitstatus):
+    """Both interlocks run, and either may fail the session."""
+    _check_skip_set(session, exitstatus)
+    config = session.config
+    if getattr(config, "workerinput", None) is not None:  # pragma: no cover
+        return
+
+    after = _committed_output_snapshot()
+    appeared = sorted(
+        path
+        for name in _COMMITTED_OUTPUT_DIRS
+        for path in after[name] - _committed_output_before.get(name, set())
+    )
+    if appeared:
+        print(
+            "\n".join(
+                [
+                    "",
+                    "COMMITTED OUTPUT WRITTEN BY A TEST.",
+                    "  These appeared in the repository's published record during this run:",
+                    *(f"    + {path}" for path in appeared),
+                    "  A test must pass an explicit tmp_path output directory instead.",
+                    "  Delete the files above, then fix the test that wrote them.",
+                ]
+            )
+        )
+        session.exitstatus = 1

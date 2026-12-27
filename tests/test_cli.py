@@ -86,3 +86,59 @@ def test_diff_command_with_fewer_than_two_snapshots_returns_zero(monkeypatch, tm
 
     assert exit_code == 0
     assert "invoked" not in called
+
+
+# ==========================================================================
+# The health command reports both checks, and its exit code drives the alarm
+# ==========================================================================
+
+def test_health_command_exits_non_zero_when_windows_are_owed_a_score(monkeypatch, capsys):
+    """health.yml branches on this exit code alone to decide whether to open an
+    issue. A pipeline publishing perfectly but scoring nothing has to exit
+    non-zero, which for four months it did not.
+    """
+    import json as _json
+
+    from eq import cli, health
+
+    def unscored(**kwargs):
+        return health.Report(
+            freshness=health.check_health(
+                directory=kwargs.get("forecasts_dir") or kwargs.get("directory"),
+                now=kwargs.get("now"),
+            ),
+            scoring=health.ScoringCheck(
+                healthy=False,
+                checked_at=__import__("datetime").datetime(
+                    2026, 12, 27, tzinfo=__import__("datetime").timezone.utc
+                ),
+                due=436,
+                recorded=0,
+                awaiting_freeze=212,
+                owed=[],
+                owed_total=436,
+                reason="436 of 436 window(s) past their T+45 freeze have no committed score",
+            ),
+        )
+
+    monkeypatch.setattr(cli.health, "check_all", unscored)
+    code = cli.main(["health"])
+    assert code == 1
+
+    report = _json.loads(capsys.readouterr().out)
+    assert report["healthy"] is False
+    assert report["scoring"]["windows_owed"] == 436
+    for field in ("issue_title", "issue_body", "issue_marker", "reason"):
+        assert field in report
+
+
+def test_health_command_prints_the_scoring_section(monkeypatch, capsys):
+    import json as _json
+
+    from eq import cli
+
+    code = cli.main(["health"])
+    report = _json.loads(capsys.readouterr().out)
+    assert "scoring" in report
+    assert "freshness" in report
+    assert code in (0, 1)

@@ -45,6 +45,15 @@ EVALUATION_CATALOGUE_DIR = REPO_ROOT / "evaluation"
 # EVALUATION_CATALOGUE_DIR and REGION_DIR above.
 FORECASTS_DIR = REPO_ROOT / "forecasts"
 
+# Committed, for the same reason EVALUATION_CATALOGUE_DIR is. D7 says the score
+# of record is not recomputed once produced, which is only true if it is written
+# down somewhere that survives the run. It was not: every render rebuilt every
+# window from the T+45 snapshot, and snapshots live under the gitignored data/
+# above, so a CI runner holds only the one it pulled that morning and every
+# older window re-rendered as SCORING_FAILED. One file per scored window, here,
+# beside the frozen evaluation catalogue it was computed against.
+SCORES_DIR = REPO_ROOT / "scores"
+
 # Committed static JSON a site reads. Regenerated every publication cycle from
 # already-committed forecasts, manifests and scores, so it carries no
 # information that is not independently reconstructible from the rest of the

@@ -80,7 +80,7 @@ from datetime import date, datetime, timedelta, timezone
 from enum import Enum
 from pathlib import Path
 
-from eq import expander, paths, score, snapshots, storage
+from eq import expander, paths, score, scores, snapshots, storage
 
 # Frozen by D7: the score of record is computed 45 days after window close.
 T_PLUS_DAYS = 45
@@ -442,6 +442,32 @@ def freeze_window(
         catalogue_path=catalogue_path,
         n_events=len(windowed),
         score=result,
+    )
+
+
+def recorded_evaluation(stored: "scores.StoredScore") -> FrozenEvaluation:
+    """A FrozenEvaluation in state SCORED, rebuilt from a committed score.
+
+    This is how D7's "that score is not recomputed" becomes true rather than
+    aspirational. `freeze_window` below needs this window's T+45 snapshot to
+    produce a score, and that snapshot is gone: snapshots live under the
+    gitignored `data/`, so a CI runner holds only the one it pulled that
+    morning. Re-deriving is therefore not merely wasteful, it is impossible,
+    and for four months it published "scoring failed" about windows that had
+    scored correctly.
+
+    The state is SCORED unconditionally and carries no `snapshot_path`: the
+    snapshot that produced this number is not on this machine and saying
+    otherwise would invent provenance. What the number rests on is recorded in
+    the score file itself, as its provenance and its frozen catalogue hash.
+    """
+    return FrozenEvaluation(
+        window_start=stored.window_start,
+        window_end=stored.window_end,
+        state=WindowState.SCORED,
+        target_snapshot_date=stored.target_snapshot_date,
+        n_events=stored.n_events,
+        score=stored.score,
     )
 
 

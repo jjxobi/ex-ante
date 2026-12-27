@@ -47,4 +47,7 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+# scripts/ is importable so the one-off recovery tool in it can be tested
+# like anything else. scripts/audit_history.py deliberately imports nothing
+# from eq and is not affected by this.
+pythonpath = ["src", "scripts"]

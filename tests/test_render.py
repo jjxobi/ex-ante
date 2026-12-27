@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from eq import expander, freeze, publish, region, render, score, storage
+from eq import expander, freeze, publish, region, render, score, scores, storage
 from eq.masked import MaskedCount
 
 FIXTURE = pathlib.Path(__file__).parent / "fixtures" / "catalogue-fit-window.parquet"
@@ -336,6 +336,7 @@ def test_build_scoreboard_distinguishes_scored_gap_and_not_yet_scoreable(
     forecasts_dir = tmp_path / "forecasts"
     snapshot_dir = tmp_path / "snapshots"
     evaluation_dir = tmp_path / "evaluation"
+    scores_dir = tmp_path / "scores"
     snapshot_dir.mkdir()
 
     # W1 [07-20, 07-27): published, and its T+45 snapshot (2026-09-10) exists
@@ -369,6 +370,7 @@ def test_build_scoreboard_distinguishes_scored_gap_and_not_yet_scoreable(
         forecasts_dir=forecasts_dir,
         snapshot_dir=snapshot_dir,
         evaluation_output_dir=evaluation_dir,
+        scores_dir=scores_dir,
     )
 
     def iso(value):
@@ -491,3 +493,315 @@ def test_predicted_and_actual_are_never_emitted_across_different_masks():
         render.render_window(
             evaluation, model="baseline", horizon="weekly", stratum="shallow"
         )
+
+
+# ==========================================================================
+# D7: the score of record survives the run that produced it
+#
+# The defect these cover, exactly as it ran in production for four months:
+# build_scoreboard rebuilt every window from its T+45 snapshot on every run.
+# Snapshots are gitignored, so a CI runner holds only the one it pulled that
+# morning. Every window scored correctly on the single day its T+45 date
+# arrived, published as SCORED for 24 hours, then re-rendered as
+# SCORING_FAILED permanently. On 2026-12-27 the live record reported
+# "scoring failed" for 436 of 652 windows, 95 of which had scored correctly.
+# ==========================================================================
+
+def _publish_and_score_one_window(tmp_path, fit_events, dense_shallow_week):
+    """Publish one window, render it on the day its T+45 snapshot exists.
+
+    Returns the directories so a caller can re-render after deleting the
+    snapshot, which is what a CI runner does on every subsequent day.
+    """
+    forecasts_dir = tmp_path / "forecasts"
+    snapshot_dir = tmp_path / "snapshots"
+    evaluation_dir = tmp_path / "evaluation"
+    scores_dir = tmp_path / "scores"
+    snapshot_dir.mkdir()
+
+    publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=dense_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=2), output_dir=forecasts_dir,
+    )
+    storage.write_parquet_atomic(fit_events, snapshot_dir / "catalogue-2026-09-10.parquet")
+
+    windows = render.build_scoreboard(
+        "baseline", "weekly", "shallow",
+        record_start=WINDOW_START,
+        now=datetime(2026, 9, 11, tzinfo=timezone.utc),
+        forecasts_dir=forecasts_dir,
+        snapshot_dir=snapshot_dir,
+        evaluation_output_dir=evaluation_dir,
+        scores_dir=scores_dir,
+    )
+    return windows, forecasts_dir, snapshot_dir, evaluation_dir, scores_dir
+
+
+def test_scoring_a_window_records_it_so_the_next_run_does_not_rescore(
+    tmp_path, fit_events, dense_shallow_week
+):
+    windows, _f, _s, _e, scores_dir = _publish_and_score_one_window(
+        tmp_path, fit_events, dense_shallow_week
+    )
+    assert windows[0]["state"] == "SCORED"
+
+    recorded = scores.read_score(
+        "baseline", "weekly", "shallow", WINDOW_START, base_dir=scores_dir
+    )
+    assert recorded is not None
+    assert recorded.provenance == scores.PROVENANCE_SCORED
+    assert recorded.n_events == windows[0]["n_events"]
+    assert recorded.score.n_test_comparison().expected == pytest.approx(
+        windows[0]["counts"]["predicted"]
+    )
+
+
+def test_a_scored_window_stays_scored_once_its_snapshot_is_gone(
+    tmp_path, fit_events, dense_shallow_week
+):
+    """The regression test for the whole defect.
+
+    Scores the window with its snapshot present, deletes every snapshot the
+    way a fresh CI checkout does, re-renders, and requires the window to still
+    report its original score rather than SCORING_FAILED.
+    """
+    first, forecasts_dir, snapshot_dir, evaluation_dir, scores_dir = (
+        _publish_and_score_one_window(tmp_path, fit_events, dense_shallow_week)
+    )
+    assert first[0]["state"] == "SCORED"
+    original = first[0]["counts"]["predicted"]
+
+    for stale in snapshot_dir.glob("*.parquet"):
+        stale.unlink()
+    storage.write_parquet_atomic(fit_events, snapshot_dir / "catalogue-2026-12-27.parquet")
+
+    second = render.build_scoreboard(
+        "baseline", "weekly", "shallow",
+        record_start=WINDOW_START,
+        now=datetime(2026, 12, 27, tzinfo=timezone.utc),
+        forecasts_dir=forecasts_dir,
+        snapshot_dir=snapshot_dir,
+        evaluation_output_dir=evaluation_dir,
+        scores_dir=scores_dir,
+    )
+    scored = [w for w in second if w["window_start_utc"] == first[0]["window_start_utc"]][0]
+    assert scored["state"] == "SCORED"
+    assert scored["counts"]["predicted"] == pytest.approx(original)
+    assert "tests" in scored
+
+
+def test_a_recorded_score_is_used_even_when_the_snapshot_is_still_present(
+    tmp_path, fit_events, dense_shallow_week
+):
+    """D7 says the score is not recomputed, not that it is recomputed when
+    convenient. A recorded score wins over re-deriving one, so the published
+    number cannot drift because a snapshot happened to still be on the runner.
+    """
+    _first, forecasts_dir, snapshot_dir, evaluation_dir, scores_dir = (
+        _publish_and_score_one_window(tmp_path, fit_events, dense_shallow_week)
+    )
+
+    path = scores.feed_path("baseline", "weekly", "shallow", base_dir=scores_dir)
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    key = WINDOW_START.date().isoformat()
+    payload["windows"][key]["expected_count"] = 999.0
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+    windows = render.build_scoreboard(
+        "baseline", "weekly", "shallow",
+        record_start=WINDOW_START,
+        now=datetime(2026, 9, 11, tzinfo=timezone.utc),
+        forecasts_dir=forecasts_dir,
+        snapshot_dir=snapshot_dir,
+        evaluation_output_dir=evaluation_dir,
+        scores_dir=scores_dir,
+    )
+    assert windows[0]["counts"]["predicted"] == pytest.approx(999.0)
+
+
+def test_a_recorded_information_gain_reaches_the_rendered_skill_block(
+    tmp_path, fit_events, dense_shallow_week
+):
+    """D10's caveat has to travel with a skill number read from disk too."""
+    _first, forecasts_dir, snapshot_dir, evaluation_dir, scores_dir = (
+        _publish_and_score_one_window(tmp_path, fit_events, dense_shallow_week)
+    )
+    recorded = scores.read_score(
+        "baseline", "weekly", "shallow", WINDOW_START, base_dir=scores_dir
+    )
+    scores.write_score(
+        recorded.score,
+        model="baseline", horizon="weekly", stratum="shallow",
+        n_events=recorded.n_events,
+        target_snapshot_date=recorded.target_snapshot_date,
+        provenance=scores.PROVENANCE_SCORED,
+        information_gain=-0.25,
+        replace=True,
+        base_dir=scores_dir,
+    )
+
+    windows = render.build_scoreboard(
+        "baseline", "weekly", "shallow",
+        record_start=WINDOW_START,
+        now=datetime(2026, 9, 11, tzinfo=timezone.utc),
+        forecasts_dir=forecasts_dir,
+        snapshot_dir=snapshot_dir,
+        evaluation_output_dir=evaluation_dir,
+        scores_dir=scores_dir,
+    )
+    assert windows[0]["skill"]["information_gain"] == pytest.approx(-0.25)
+    assert "known, documented deficiency" in windows[0]["skill"]["baseline_caveat"]
+
+
+# ==========================================================================
+# The payload carries the total, not just the rows
+# ==========================================================================
+
+def test_render_site_aggregates_every_scoreboard_it_carries():
+    """The page caps what it draws, because the record grows by four rows a
+    day and never shrinks. A cap over a newest-first sort means the only rows
+    with results in them are the ones a reader never reaches: on 2026-12-27
+    the four scored windows sat at positions 208 to 211 behind a 60 row cap.
+
+    So the total is computed here, over the whole record, and shipped beside
+    the rows. A capped view of a complete aggregate is honest; a capped view
+    with no aggregate is what shipped for four months.
+    """
+    scored = {
+        "model": "baseline", "horizon": "daily", "stratum": "shallow",
+        "window_start_utc": "2026-08-07T00:00:00Z",
+        "window_end_utc": "2026-08-08T00:00:00Z",
+        "state": "SCORED", "state_label": "scored", "n_events": 3,
+        "counts": {"predicted": 2.0, "actual": 3.0, "difference": 1.0,
+                   "mask_id": "g" * 64},
+        "tests": {
+            "N": {"name": "N", "status": "APPLICABLE", "label": None,
+                  "quantile": [0.4, 0.6], "observed_statistic": 3.0},
+            "S": {"name": "S", "status": "APPLICABLE", "label": None,
+                  "quantile": 0.01, "observed_statistic": -1.0},
+            "M": {"name": "M", "status": "APPLICABLE", "label": None,
+                  "quantile": 0.5, "observed_statistic": -1.0},
+            "L": {"name": "L", "status": "APPLICABLE", "label": None,
+                  "quantile": 0.5, "observed_statistic": -1.0},
+        },
+    }
+    payload = render.render_site(
+        {"baseline/daily/shallow": [scored]},
+        now=datetime(2026, 12, 27, tzinfo=timezone.utc),
+    )
+    got = payload["aggregates"]["baseline/daily/shallow"]
+    assert got["windows_scored"] == 1
+    assert got["counts"]["observed"] == pytest.approx(3.0)
+    assert got["tests"]["S"]["rejected"] == 1
+
+
+def test_every_scoreboard_in_a_payload_gets_its_own_aggregate():
+    payload = render.render_site(
+        {"baseline/daily/shallow": [], "baseline/weekly/deep": []},
+        now=datetime(2026, 12, 27, tzinfo=timezone.utc),
+    )
+    assert set(payload["aggregates"]) == {"baseline/daily/shallow", "baseline/weekly/deep"}
+    assert payload["aggregates"]["baseline/daily/shallow"]["counts"] is None
+
+
+# ==========================================================================
+# Information gain, measured from committed bytes
+#
+# eq.score.information_gain has existed and been tested since August. Nothing
+# in production ever called it. That mattered more than an unused function
+# usually does: both registered models normalise to the same total expected
+# count, so their published `counts` blocks are identical to four decimal
+# places and the N test cannot separate them. Information gain is the only
+# number that can, and the page was publishing two models a reader had no way
+# to tell apart.
+# ==========================================================================
+
+def test_information_gain_is_measured_against_the_benchmark(tmp_path, fit_events, dense_shallow_week):
+    """Reads the committed frozen catalogue, never a snapshot.
+
+    That is Rule 3 ("scoring reads only committed bytes") and it is also the
+    only option: the T+45 snapshot is gitignored and gone. It makes the frozen
+    evaluation catalogue load bearing, which it had never been, having been
+    written and committed every day and read by nothing.
+    """
+    from eq import adaptive as adaptive_model
+
+    forecasts_dir = tmp_path / "forecasts"
+    grid_hash = region.grid_hash()
+
+    publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=dense_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=2), output_dir=forecasts_dir,
+    )
+    fitted = adaptive_model.fit(fit_events, "shallow")
+    adaptive_separable = adaptive_model.forecast(fitted, WINDOW_START, WINDOW_END)
+    publish.publish_forecast(
+        model="adaptive", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=adaptive_separable, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=2), output_dir=forecasts_dir,
+    )
+
+    catalogue = tmp_path / "catalogue.parquet"
+    storage.write_parquet_atomic(fit_events, catalogue)
+    evaluation = freeze.FrozenEvaluation(
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        state=freeze.WindowState.SCORED,
+        target_snapshot_date=WINDOW_END.date(),
+        catalogue_path=catalogue, n_events=len(fit_events),
+    )
+    dense = expander.expand(adaptive_separable, expected_grid_hash=grid_hash)
+
+    gain = render.measure_information_gain(
+        "adaptive", "weekly", "shallow", evaluation, dense,
+        forecasts_dir=forecasts_dir, grid_hash=grid_hash,
+    )
+    assert isinstance(gain, float)
+
+
+def test_the_benchmark_has_no_information_gain_over_itself(tmp_path, fit_events, dense_shallow_week):
+    """None, not 0.0. Zero would be a measured tie; None says the comparison
+    does not exist for this model.
+    """
+    forecasts_dir = tmp_path / "forecasts"
+    publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=dense_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=2), output_dir=forecasts_dir,
+    )
+    catalogue = tmp_path / "catalogue.parquet"
+    storage.write_parquet_atomic(fit_events, catalogue)
+    evaluation = freeze.FrozenEvaluation(
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        state=freeze.WindowState.SCORED,
+        target_snapshot_date=WINDOW_END.date(),
+        catalogue_path=catalogue, n_events=len(fit_events),
+    )
+    dense = expander.expand(dense_shallow_week, expected_grid_hash=region.grid_hash())
+    assert render.measure_information_gain(
+        "baseline", "weekly", "shallow", evaluation, dense,
+        forecasts_dir=forecasts_dir, grid_hash=region.grid_hash(),
+    ) is None
+
+
+def test_an_empty_window_has_no_information_gain_to_measure(tmp_path, dense_shallow_week):
+    """No frozen catalogue is written for a window with no events, and a
+    likelihood comparison over no events is the same undefined quantity D7.1a
+    flags on the S, M and L tests. Absent, not zero.
+    """
+    evaluation = freeze.FrozenEvaluation(
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        state=freeze.WindowState.SCORED,
+        target_snapshot_date=WINDOW_END.date(),
+        catalogue_path=None, n_events=0,
+    )
+    dense = expander.expand(dense_shallow_week, expected_grid_hash=region.grid_hash())
+    assert render.measure_information_gain(
+        "adaptive", "weekly", "shallow", evaluation, dense,
+        forecasts_dir=tmp_path, grid_hash=region.grid_hash(),
+    ) is None

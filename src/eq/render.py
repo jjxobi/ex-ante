@@ -46,7 +46,7 @@ import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from eq import anchor, expander, freeze, paths, publish, region, score
+from eq import anchor, expander, freeze, paths, publish, region, score, scores, storage
 
 # D10: the caveat that must travel with any skill score reported against the
 # baseline. Quoted, not paraphrased, so this file and DECISIONS.md cannot
@@ -63,6 +63,12 @@ BASELINE_WEAKNESS_CAVEAT = (
 )
 
 NO_SEISMICITY_LABEL = "no seismicity in window"
+
+# D10: the model every other model's skill is measured against. Named once
+# here so the "which one is the benchmark" question has a single answer, and
+# so information gain is never computed against whichever model happened to
+# be first in a tuple.
+BENCHMARK_MODEL = "baseline"
 
 STATE_LABELS = {
     freeze.WindowState.PUBLISHED_NOT_YET_SCOREABLE: "published, not yet scoreable",
@@ -324,6 +330,256 @@ def expected_window_starts(
 
 
 # --------------------------------------------------------------------------
+# The record as a total
+# --------------------------------------------------------------------------
+
+# D13.4b's threshold, quoted rather than paraphrased: "the pyCSEP spatial
+# consistency test returns a quantile below 0.05". Strictly below, which is why
+# the comparison here is < and not <=.
+REJECTION_QUANTILE = 0.05
+
+# Why the N test gets no rejection rate. Its quantile is a (lower, upper) pair
+# from a two-sided test, and D13.4b states the 0.05 rule for the spatial test
+# only. Picking a side here would publish a rejection rate this project has
+# never justified, on the one test that is applicable in every window, so it
+# would be both wrong and prominent. The aggregate counts above are the N
+# question asked at record level, and they are stated instead.
+N_TEST_CRITERION = (
+    "none applied: the N test returns a two-sided (lower, upper) quantile pair "
+    "and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial "
+    "test only. The predicted-against-observed counts are the same question "
+    "asked over the whole record, and are reported above instead."
+)
+
+QUANTILE_CRITERION = f"quantile strictly below {REJECTION_QUANTILE}, per D13.4b"
+
+
+class MaskDisagreementError(ValueError):
+    """Raised when windows scored over different regions would be summed.
+
+    The same failure `eq.masked` exists to prevent, one level up: two
+    individually correct totals, taken over different grids, added together.
+    A grid change mid-record is a real event (it would require a new
+    experiment ID per D1) and the aggregate refuses rather than quietly
+    producing a number spanning both.
+    """
+
+
+def _scored_windows(windows: list[dict]) -> list[dict]:
+    return [w for w in windows if w.get("state") == freeze.WindowState.SCORED.value]
+
+
+def _test_summary(scored: list[dict], name: str) -> dict:
+    """One consistency test, aggregated over the windows it can be read on.
+
+    D6: "Anything rendering or aggregating consistency test results must read
+    `applicable` and must not read the quantile when it is false." That is the
+    whole of this function. `applicable` is the denominator a reader needs to
+    judge the rate, so it is reported rather than left implicit.
+    """
+    applicable = [
+        w["tests"][name]
+        for w in scored
+        if w.get("tests", {}).get(name, {}).get("status") == "APPLICABLE"
+    ]
+
+    if name == "N":
+        return {
+            "applicable": len(applicable),
+            "rejected": None,
+            "rejection_rate": None,
+            "criterion": N_TEST_CRITERION,
+        }
+
+    rejected = sum(
+        1
+        for test in applicable
+        if isinstance(test.get("quantile"), (int, float))
+        and test["quantile"] < REJECTION_QUANTILE
+    )
+    return {
+        "applicable": len(applicable),
+        "rejected": rejected,
+        "rejection_rate": (rejected / len(applicable)) if applicable else None,
+        "criterion": QUANTILE_CRITERION,
+    }
+
+
+def aggregate(windows: list[dict]) -> dict:
+    """The whole record as one set of numbers, from already-rendered windows.
+
+    WHY THIS EXISTS. D13.4b: "One extreme quantile is unremarkable; the
+    calibration only means anything in aggregate." D6 measured 30 percent of
+    daily windows as holding no in-region shallow events, so the per-window
+    scoreboard is mostly windows with nothing in them, and a reader scrolling
+    it learns nothing. Nothing in production aggregated anything: the page
+    carried 652 rows of per-window state and no total, which is why four
+    months of correct operation read as having produced no evidence.
+
+    WHY IT TAKES RENDERED WINDOWS RATHER THAN SCORES. The aggregate is then
+    provably a summary of exactly what was published, not a parallel
+    computation over the same inputs that could disagree with it. A reader can
+    recompute every figure here from the rows in the same payload.
+
+    `counts` is None, never a zero total, when no window has scored: zero
+    predicted against zero observed is a flawless forecast, and an empty
+    record must not be able to render as one.
+    """
+    scored = _scored_windows(windows)
+
+    counts = None
+    if scored:
+        masks = {w["counts"]["mask_id"] for w in scored if "counts" in w}
+        if len(masks) > 1:
+            raise MaskDisagreementError(
+                f"refusing to aggregate windows scored over {len(masks)} "
+                f"different regions: {sorted(masks)}. Summing them would add "
+                f"counts taken over different grids, which is the defect "
+                f"eq.masked exists to prevent, one level up. A grid change "
+                f"requires a new experiment ID per D1, and a record spanning "
+                f"one is two records."
+            )
+        predicted = sum(w["counts"]["predicted"] for w in scored if "counts" in w)
+        observed = sum(w["counts"]["actual"] for w in scored if "counts" in w)
+        counts = {
+            "mask_id": masks.pop() if masks else None,
+            "predicted": predicted,
+            "observed": observed,
+            "difference": observed - predicted,
+            "ratio": (observed / predicted) if predicted else None,
+            # Positive means the forecast expected more than happened. Stated
+            # the same way round as D14's finding so the live number and the
+            # pre-registered one can be read against each other directly.
+            "pct_over_prediction": (
+                100.0 * (predicted - observed) / observed if observed else None
+            ),
+        }
+
+    # Empty means no event IN REGION, read from counts.actual, never from the
+    # window's n_events. They are different numbers: n_events is every event
+    # GeoNet recorded in the window, while counts.actual is what survived the
+    # region, magnitude and stratum filters. counts.actual is the one that
+    # decides whether the S, M and L tests mean anything (D7.1a) and the one
+    # D6 measured when it found 30 percent of daily windows empty. Window
+    # 2026-08-07 is the live example: 3 events in the window, 0 in region.
+    # Counting by n_events reported 0 empty windows across the whole record.
+    empty = sum(
+        1 for w in scored if "counts" in w and w["counts"].get("actual", 0) == 0
+    )
+    gains = [
+        w["skill"]["information_gain"]
+        for w in scored
+        if isinstance(w.get("skill", {}).get("information_gain"), (int, float))
+    ]
+
+    out = {
+        "windows_total": len(windows),
+        "windows_scored": len(scored),
+        "windows_awaiting_score": sum(
+            1
+            for w in windows
+            if w.get("state") == freeze.WindowState.PUBLISHED_NOT_YET_SCOREABLE.value
+        ),
+        "windows_scoring_failed": sum(
+            1 for w in windows if w.get("state") == freeze.WindowState.SCORING_FAILED.value
+        ),
+        "windows_never_published": sum(
+            1 for w in windows if w.get("state") == freeze.WindowState.NEVER_PUBLISHED.value
+        ),
+        "counts": counts,
+        "empty_windows": {
+            "count": empty,
+            "share": (empty / len(scored)) if scored else None,
+        },
+        "tests": {name: _test_summary(scored, name) for name in ("N", "S", "M", "L")},
+        "rejection_reference": REJECTION_QUANTILE,
+    }
+
+    if gains:
+        # Routed through skill_block so D10's caveat is attached by the same
+        # single function that attaches it to a per-window gain. See this
+        # module's docstring: there is deliberately only one place in this
+        # codebase that writes an information gain number.
+        block = skill_block(sum(gains) / len(gains))
+        block["windows"] = len(gains)
+        out["skill"] = block
+
+    return out
+
+
+# --------------------------------------------------------------------------
+# Skill against the benchmark, measured from committed bytes only
+# --------------------------------------------------------------------------
+
+def measure_information_gain(
+    model: str,
+    horizon: str,
+    stratum: str,
+    evaluation: "freeze.FrozenEvaluation",
+    dense: "expander.DenseForecast | None",
+    *,
+    forecasts_dir: Path,
+    grid_hash: str,
+) -> float | None:
+    """This model's information gain over the benchmark on one scored window,
+    or None when the comparison does not exist.
+
+    WHY THIS IS THE ONLY NUMBER THAT SEPARATES THE TWO MODELS. Both registered
+    models normalise to the same total expected count, so every published
+    `counts` block is identical between them to four decimal places and the N
+    test can never tell them apart. Only the spatial distribution differs, and
+    information gain is the one statistic that scores that difference as a
+    single number. `eq.score.information_gain` has existed, tested, since
+    August; nothing in production ever called it, so the page published two
+    models a reader had no way to distinguish.
+
+    WHY IT READS THE FROZEN CATALOGUE. The events are taken from the committed
+    T+45 evaluation catalogue this window was scored against, never from a
+    snapshot. That is Rule 3 ("scoring reads only committed bytes") and it is
+    also the only option: the snapshot is gitignored and gone. It makes the
+    frozen catalogue load bearing, which it had never been: it was written and
+    committed every day and read by nothing.
+
+    Returns None, rather than a number, in four cases that are not failures:
+    the model IS the benchmark and has nothing to gain over; the window was
+    empty, so there is no catalogue file and no likelihood to compare; the
+    benchmark never published this window; or the forecast is not in hand.
+    """
+    if model == BENCHMARK_MODEL or dense is None:
+        return None
+    if evaluation.catalogue_path is None or not Path(evaluation.catalogue_path).exists():
+        # An empty window writes no frozen catalogue (eq.freeze only writes one
+        # when the window held events). A likelihood comparison over no events
+        # is the same undefined quantity D7.1a flags on the S, M and L tests,
+        # so it is absent rather than zero.
+        return None
+
+    window_start = evaluation.window_start
+    benchmark_path = (
+        Path(forecasts_dir)
+        / BENCHMARK_MODEL
+        / horizon
+        / stratum
+        / f"{window_start.date().isoformat()}.json"
+    )
+    if not benchmark_path.exists():
+        return None
+
+    benchmark_dense = expander.expand(
+        publish.load_forecast(benchmark_path), expected_grid_hash=grid_hash
+    )
+    events = storage.read_parquet(Path(evaluation.catalogue_path))
+    return score.information_gain(
+        dense,
+        benchmark_dense,
+        events,
+        evaluation.window_start,
+        evaluation.window_end,
+        stratum=stratum,
+    )
+
+
+# --------------------------------------------------------------------------
 # A full scoreboard for one (model, horizon, stratum)
 # --------------------------------------------------------------------------
 
@@ -337,6 +593,7 @@ def build_scoreboard(
     forecasts_dir: Path | None = None,
     snapshot_dir: Path | None = None,
     evaluation_output_dir: Path | None = None,
+    scores_dir: Path | None = None,
 ) -> list[dict]:
     """Every window of this (model, horizon, stratum) from `record_start` to
     `now`, each rendered through `render_window`.
@@ -356,11 +613,35 @@ def build_scoreboard(
     reference = datetime.now(timezone.utc) if now is None else _as_utc_datetime(now)
     published = discover_manifests(model, horizon, stratum, forecasts_dir=forecasts_dir)
     grid_hash = region.grid_hash()
+    base = paths.FORECASTS_DIR if forecasts_dir is None else Path(forecasts_dir)
 
     windows: list[dict] = []
     for window_start in expected_window_starts(horizon, record_start, reference):
         window_end = window_start + HORIZON_LENGTH[horizon]
         manifest = published.get(window_start)
+
+        # D7, first and before anything else: a score that has already been
+        # produced is the score of record and is not recomputed. Reading it
+        # back is not an optimisation. The T+45 snapshot it was computed
+        # against is gitignored and gone from this machine, so re-deriving
+        # would not reproduce the number, it would report SCORING_FAILED about
+        # a window that scored correctly. That is what ran in production from
+        # August to December.
+        recorded = scores.read_score(
+            model, horizon, stratum, window_start, base_dir=scores_dir
+        )
+        if recorded is not None:
+            windows.append(
+                render_window(
+                    freeze.recorded_evaluation(recorded),
+                    model=model,
+                    horizon=horizon,
+                    stratum=stratum,
+                    manifest=manifest,
+                    information_gain=recorded.information_gain,
+                )
+            )
+            continue
 
         if manifest is None:
             evaluation = freeze.freeze_window(
@@ -372,8 +653,8 @@ def build_scoreboard(
                 output_dir=evaluation_output_dir,
                 now=reference,
             )
+            dense = None
         else:
-            base = paths.FORECASTS_DIR if forecasts_dir is None else Path(forecasts_dir)
             a_forecast_path = base / model / horizon / stratum / f"{window_start.date().isoformat()}.json"
             separable = publish.load_forecast(a_forecast_path)
             dense = expander.expand(separable, expected_grid_hash=grid_hash)
@@ -387,8 +668,45 @@ def build_scoreboard(
                 now=reference,
             )
 
+        information_gain = None
+        if evaluation.state is freeze.WindowState.SCORED:
+            information_gain = measure_information_gain(
+                model,
+                horizon,
+                stratum,
+                evaluation,
+                dense,
+                forecasts_dir=base,
+                grid_hash=grid_hash,
+            )
+            # Written the moment it exists, in the same run that produced it,
+            # so the next render reads it rather than failing to rebuild it.
+            scores.write_score(
+                evaluation.score,
+                model=model,
+                horizon=horizon,
+                stratum=stratum,
+                n_events=evaluation.n_events,
+                target_snapshot_date=evaluation.target_snapshot_date,
+                provenance=scores.PROVENANCE_SCORED,
+                information_gain=information_gain,
+                catalogue_sha256=(
+                    anchor.sha256_file(evaluation.catalogue_path)
+                    if evaluation.catalogue_path is not None
+                    else None
+                ),
+                base_dir=scores_dir,
+            )
+
         windows.append(
-            render_window(evaluation, model=model, horizon=horizon, stratum=stratum, manifest=manifest)
+            render_window(
+                evaluation,
+                model=model,
+                horizon=horizon,
+                stratum=stratum,
+                manifest=manifest,
+                information_gain=information_gain,
+            )
         )
 
     return windows
@@ -414,6 +732,14 @@ def render_site(scoreboards: dict[str, list[dict]], *, now: date | datetime | No
             "absent": anchor.CI_ABSENT_NOTE,
         },
         "scoreboards": scoreboards,
+        # One aggregate per scoreboard, over every window in it. The page caps
+        # how many rows it draws and sorts newest first, so without this the
+        # only rows carrying results are the ones a reader never scrolls to.
+        # Computed here, from the rows in this same payload, so a reader can
+        # recompute any figure in it rather than taking it on trust.
+        "aggregates": {
+            name: aggregate(windows) for name, windows in scoreboards.items()
+        },
     }
 
 

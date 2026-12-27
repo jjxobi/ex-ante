@@ -73,13 +73,20 @@ jobs:
 
       - name: Score due windows and render the scoreboard
         # eq.cli render calls eq.render.build_scoreboard, which for every
-        # window in a (model, horizon, stratum)'s history either finds the
-        # window already scored, freezes and scores it if T+45 has now
+        # window in a (model, horizon, stratum)'s history either reads the
+        # committed score of record from scores/ (D7: a score is not
+        # recomputed once produced), freezes and scores it if T+45 has now
         # passed (eq.freeze, writing the committed T+45 evaluation catalogue
-        # per D7 / Rule 3), or renders it as a permanent NEVER_PUBLISHED gap
-        # if no forecast was ever committed for it (Rule 1 / D11). This is
-        # the "score" and "render" pipeline stages from the design spec's
-        # architecture diagram run together, once per forecast type.
+        # per D7 / Rule 3, and eq.scores writing the score itself), or renders
+        # it as a permanent NEVER_PUBLISHED gap if no forecast was ever
+        # committed for it (Rule 1 / D11). This is the "score" and "render"
+        # pipeline stages from the design spec's architecture diagram run
+        # together, once per forecast type.
+        #
+        # The first clause above described the intent from the day this file
+        # was written and was false until scores/ existed: there was nothing to
+        # find, so every window was re-derived from a snapshot the runner does
+        # not have, and re-rendered as SCORING_FAILED.
         run: |
           set -e
           for model in baseline adaptive; do
@@ -95,9 +102,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # git add aborts the whole staging operation, and stages nothing, if
-          # any single pathspec matches no file. All three directories do exist
-          # by this point today: evaluation/ is tracked so checkout restores it,
-          # publish-cycle creates forecasts/, and the render step creates site/.
+          # any single pathspec matches no file. All four directories do exist
+          # by this point today: evaluation/ and scores/ are tracked so checkout
+          # restores them, publish-cycle creates forecasts/, and the render step
+          # creates site/.
+          #
+          # scores/ is the one that must never be dropped. It holds the score of
+          # record (D7), and a score that is produced and not committed is a
+          # score that is gone: the T+45 snapshot it was computed from lives
+          # under the gitignored data/ and exists only on this runner. That is
+          # exactly how 436 of 652 windows came to report "scoring failed" about
+          # windows that had scored correctly.
           # The hazard is what happens if that ever stops being true, which is
           # out of proportion to its cause. The run would have already published
           # its windows, and discarding them here means Rule 1 forbids ever
@@ -108,7 +123,7 @@ jobs:
             echo "publish-cycle produced no forecasts directory" >&2
             exit 1
           fi
-          for path in forecasts evaluation site; do
+          for path in forecasts evaluation scores site; do
             if [ -d "$path" ]; then
               git add "$path"
             fi
