@@ -121,6 +121,12 @@ class PublishedForecast:
     manifest_path: Path
     manifest: dict
 
+    # True when this call found an earlier commitment for the same window and
+    # kept it rather than overwriting it with a shorter lead. See
+    # LOOKAHEAD_WINDOWS below for why a refresh used to cost the project its
+    # headline number.
+    retained: bool = False
+
 
 @dataclass(frozen=True)
 class PublicationCycle:
@@ -130,6 +136,19 @@ class PublicationCycle:
 
     published: list[PublishedForecast]
     input_catalogue_hash: str
+
+    @property
+    def retained(self) -> list[PublishedForecast]:
+        """The windows this cycle left alone because an earlier, longer-lead
+        commitment already stood. Once the lookahead has been running, most of
+        a steady-state cycle is retentions.
+        """
+        return [p for p in self.published if p.retained]
+
+    @property
+    def written(self) -> list[PublishedForecast]:
+        """The windows this cycle actually wrote."""
+        return [p for p in self.published if not p.retained]
 
 
 # --------------------------------------------------------------------------
@@ -195,6 +214,45 @@ def manifest_path_for(a_forecast_path: Path) -> Path:
 
 
 # --------------------------------------------------------------------------
+# An earlier commitment to the same window
+# --------------------------------------------------------------------------
+
+def _existing_commitment(a_forecast_path: Path) -> dict | None:
+    """The manifest already standing for this window, or None.
+
+    Requires BOTH the forecast and a readable manifest naming it. A forecast
+    with no manifest is a crashed partial write, not a commitment: nothing
+    attests to it, so there is nothing to protect and the caller completes it
+    instead. An unreadable manifest is treated the same way rather than
+    raising, because refusing to publish today over a corrupt file from an
+    earlier run would turn one bad byte into a permanent gap under Rule 1.
+    """
+    manifest_file = manifest_path_for(a_forecast_path)
+    if not a_forecast_path.exists() or not manifest_file.exists():
+        return None
+    try:
+        manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return None
+    if not isinstance(manifest, dict) or "published_at_utc" not in manifest:
+        return None
+    return manifest
+
+
+def _lead_of(manifest: dict, window_start: datetime) -> timedelta:
+    """How far ahead of its window this manifest was published.
+
+    Negative for a manifest published after its window opened, which Rule 1
+    means should not exist; it is still computed rather than rejected so that
+    comparing leads never silently treats a broken manifest as the better one.
+    """
+    published_at = datetime.fromisoformat(
+        manifest["published_at_utc"].replace("Z", "+00:00")
+    ).astimezone(timezone.utc)
+    return window_start - published_at
+
+
+# --------------------------------------------------------------------------
 # The refusal: Rule 1 itself
 # --------------------------------------------------------------------------
 
@@ -254,6 +312,40 @@ def publish_forecast(
     region.assert_grid_hash(separable["grid_hash"])
 
     dest = forecast_path(model, horizon, stratum, start_dt, base_dir=output_dir)
+
+    # The lookahead refresh, refused when it would shorten the lead.
+    #
+    # LOOKAHEAD_WINDOWS publishes every window twice, and the second write used
+    # to replace the first. Since the second write is by definition later, it
+    # always recorded a SHORTER lead than the commitment it destroyed. On the
+    # live record that turned 46 hour commitments into 2 minute ones: 188 of
+    # 652 published forecasts carried under 2 hours of lead, 100 under one
+    # hour, and the page reported the minimum, +0.0h, as its integrity
+    # headline. The early forecast was sitting in git the whole time.
+    #
+    # The gap protection the lookahead exists for is untouched. A window is
+    # still first published a full cycle early, and a window whose early run
+    # was dropped is still published by the next one, because then there is no
+    # earlier commitment and this branch does not apply. The only thing given
+    # up is the pre-window refit on one day fresher data, which for a
+    # time-invariant model fitted over a 20 year window is not a trade at all.
+    #
+    # Checked after Rule 1 above, never before it: a window that has already
+    # started is refused whether or not a forecast exists for it.
+    existing = _existing_commitment(dest)
+    if existing is not None and _lead_of(existing, start_dt) >= start_dt - reference:
+        return PublishedForecast(
+            model=model,
+            horizon=horizon,
+            stratum=stratum,
+            window_start=start_dt,
+            window_end=end_dt,
+            forecast_path=dest,
+            manifest_path=manifest_path_for(dest),
+            manifest=existing,
+            retained=True,
+        )
+
     payload = {
         "model": model,
         "horizon": horizon,

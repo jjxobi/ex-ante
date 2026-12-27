@@ -442,3 +442,192 @@ def test_lookahead_windows_are_all_still_in_the_future():
     for horizon in publish.HORIZONS:
         for start, _ in publish.upcoming_windows(horizon, reference):
             assert start > reference
+
+
+# ==========================================================================
+# The lookahead refresh must not shorten the recorded lead
+#
+# LOOKAHEAD_WINDOWS publishes each window twice: once about 46 hours ahead,
+# and again on the following cycle. The second write replaced the first, so
+# the manifest recorded the LATE publication and the early commitment was
+# overwritten. Measured on the live record on 2026-12-27, across 652
+# published forecasts:
+#
+#     188 (29 percent) carried under 2 hours of lead
+#     100 carried under 1 hour
+#     the worst was 2 minutes: window 2026-09-18, published 2026-09-17T23:57:56Z
+#
+# The page then reported the minimum of those, +0.0h, directly under the
+# heading "Can these predictions be trusted as genuine?". A 46 hour commitment
+# existed in git for that window and had been overwritten by a 2 minute one.
+#
+# The lookahead exists to stop a dropped run costing a window, and that is
+# untouched here: the FIRST publication of a window still happens a full cycle
+# early, and a window whose early run was dropped is still published by the
+# next one. What is refused is only the downgrade.
+# ==========================================================================
+
+def test_a_second_publish_of_the_same_window_keeps_the_earlier_commitment(
+    tmp_path, separable_shallow_week
+):
+    early = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=46), output_dir=tmp_path,
+    )
+    assert early.retained is False
+
+    late = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="def456",
+        now=WINDOW_START - timedelta(minutes=2), output_dir=tmp_path,
+    )
+    assert late.retained is True
+    assert late.manifest["published_at_utc"] == early.manifest["published_at_utc"]
+
+
+def test_the_retained_manifest_still_describes_the_file_on_disk(
+    tmp_path, separable_shallow_week
+):
+    """A retained manifest has to keep matching its forecast, or the audit is
+    entitled to call the record broken. Retaining the manifest while rewriting
+    the forecast would be the worst of both: a hash that no longer describes
+    the bytes it names.
+    """
+    publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=46), output_dir=tmp_path,
+    )
+    late = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="def456",
+        now=WINDOW_START - timedelta(minutes=2), output_dir=tmp_path,
+    )
+    assert late.manifest["sha256"] == anchor.sha256_file(late.forecast_path)
+
+
+def test_retaining_does_not_rewrite_the_forecast_bytes(tmp_path, separable_shallow_week):
+    first = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=46), output_dir=tmp_path,
+    )
+    before = first.forecast_path.read_bytes()
+    publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="def456",
+        now=WINDOW_START - timedelta(minutes=2), output_dir=tmp_path,
+    )
+    assert first.forecast_path.read_bytes() == before
+
+
+def test_rule_one_still_refuses_a_started_window_even_with_a_forecast_present(
+    tmp_path, separable_shallow_week
+):
+    """Retention must not become a way past Rule 1. A window that has already
+    started is refused whether or not something was published for it earlier.
+    """
+    publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=46), output_dir=tmp_path,
+    )
+    with pytest.raises(publish.WindowAlreadyStartedError):
+        publish.publish_forecast(
+            model="baseline", horizon="weekly", stratum="shallow",
+            window_start=WINDOW_START, window_end=WINDOW_END,
+            separable=separable_shallow_week, input_catalogue_hash="def456",
+            now=WINDOW_START + timedelta(seconds=1), output_dir=tmp_path,
+        )
+
+
+def test_a_dropped_early_run_still_gets_the_window_published(
+    tmp_path, separable_shallow_week
+):
+    """The failure mode LOOKAHEAD_WINDOWS exists to prevent, still prevented.
+
+    No early publication happened at all here, so the later cycle is the first
+    and writes normally rather than being treated as a downgrade.
+    """
+    only = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(minutes=2), output_dir=tmp_path,
+    )
+    assert only.retained is False
+    assert only.forecast_path.exists()
+
+
+def test_a_forecast_with_no_manifest_is_republished_rather_than_retained(
+    tmp_path, separable_shallow_week
+):
+    """A crashed run can leave a forecast with no manifest. That is not a
+    commitment to protect, it is a partial write, so the next cycle completes
+    it rather than retaining a file nothing attests to.
+    """
+    first = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="abc123",
+        now=WINDOW_START - timedelta(hours=46), output_dir=tmp_path,
+    )
+    first.manifest_path.unlink()
+
+    again = publish.publish_forecast(
+        model="baseline", horizon="weekly", stratum="shallow",
+        window_start=WINDOW_START, window_end=WINDOW_END,
+        separable=separable_shallow_week, input_catalogue_hash="def456",
+        now=WINDOW_START - timedelta(hours=20), output_dir=tmp_path,
+    )
+    assert again.retained is False
+    assert again.manifest_path.exists()
+
+
+def test_a_publish_cycle_reports_what_it_retained(cycle_result):
+    """A cycle that retains most of its windows is the normal steady state
+    once the lookahead has been running, so the split is reported rather than
+    leaving a reader to infer it from sixteen identical lines.
+    """
+    result, _output_dir = cycle_result
+    assert len(result.published) == 16
+    assert result.retained == [p for p in result.published if p.retained]
+    assert result.written == [p for p in result.published if not p.retained]
+    assert len(result.retained) + len(result.written) == 16
+
+
+def test_a_second_cycle_retains_the_windows_the_first_already_committed(tmp_path, events):
+    """The steady state, end to end.
+
+    The second cycle overlaps the first by one window per forecast type (the
+    lookahead's second window becomes the next cycle's first), and every
+    overlapping window must be retained rather than republished with a shorter
+    lead.
+    """
+    first = publish.publish_cycle(
+        events, input_catalogue_path=FIXTURE,
+        now=datetime(2027, 6, 15, 22, 0, tzinfo=timezone.utc), output_dir=tmp_path,
+    )
+    assert first.retained == []
+
+    second = publish.publish_cycle(
+        events, input_catalogue_path=FIXTURE,
+        now=datetime(2027, 6, 16, 22, 0, tzinfo=timezone.utc), output_dir=tmp_path,
+    )
+    assert second.retained, "the overlapping windows should have been kept"
+    for kept in second.retained:
+        earlier = [
+            p for p in first.published
+            if (p.model, p.horizon, p.stratum, p.window_start)
+            == (kept.model, kept.horizon, kept.stratum, kept.window_start)
+        ]
+        assert earlier, "a retained window must correspond to an earlier commitment"
+        assert kept.manifest["published_at_utc"] == earlier[0].manifest["published_at_utc"]
