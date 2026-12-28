@@ -40,18 +40,18 @@
           "rejection_rate": 0.0
         }
       },
-      "windows_awaiting_score": 7,
+      "windows_awaiting_score": 8,
       "windows_never_published": 0,
       "windows_scored": 13,
       "windows_scoring_failed": 0,
-      "windows_total": 20
+      "windows_total": 21
     }
   },
   "anchor_notes": {
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-27T07:01:25Z",
+  "generated_at_utc": "2026-12-28T01:58:56Z",
   "scoreboards": {
     "adaptive/weekly/deep": [
       {
@@ -890,7 +890,7 @@
           "sha256": "041d296a73affa7cda036dea058e934bf50bb918638cafa39e7ead0482d06eed"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -914,7 +914,7 @@
           "sha256": "d9db730357f85940d41eaf59b953cc74995040f68e63c6a0cf950ac13d8377f6"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -938,7 +938,7 @@
           "sha256": "b4a73c640f4ca29dda001b49a7ca9a25d9b71a040930efc5f378609ef80798b0"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -962,7 +962,7 @@
           "sha256": "0f6b34947e3e75b8d3c23d15f8ced2468188e21311f907882f36c8dab6a1da97"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -986,7 +986,7 @@
           "sha256": "5489cbff5498734ad6a77a08b73f8935d83d11a5e408f01c58a4a18f4b8eddf5"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -1010,7 +1010,7 @@
           "sha256": "5575f042257672d9555938513c79549e34e796bee33f65e885e7cf5022b5fa19"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -1034,12 +1034,36 @@
           "sha256": "63d576aedb4bb5ab6885f53130b376efa2eaab41c7779b653a41aebb51248bf7"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-27)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-28)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
         "window_end_utc": "2026-12-28T00:00:00Z",
         "window_start_utc": "2026-12-21T00:00:00Z"
+      },
+      {
+        "horizon": "weekly",
+        "manifest": {
+          "ci_anchor": {
+            "present": true,
+            "repository": "jjxobi/ex-ante",
+            "run_attempt": "1",
+            "run_id": "52036604004",
+            "run_url": "https://github.com/jjxobi/ex-ante/actions/runs/52036604004",
+            "workflow": "forecast"
+          },
+          "commit_sha": "a0bdaf81310626a5cde9b08340400071640aa149",
+          "lead_hours": 22.7,
+          "published_at_utc": "2026-12-27T01:15:33Z",
+          "sha256": "b2a78d2d54cd9e53c19ba093997ebaddaa0d081bea26f43aabfb7566b4b80519"
+        },
+        "model": "adaptive",
+        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-28)",
+        "state": "PUBLISHED_NOT_YET_SCOREABLE",
+        "state_label": "published, not yet scoreable",
+        "stratum": "deep",
+        "window_end_utc": "2027-01-04T00:00:00Z",
+        "window_start_utc": "2026-12-28T00:00:00Z"
       }
     ]
   }
