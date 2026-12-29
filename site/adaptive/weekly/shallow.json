@@ -51,7 +51,7 @@
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-28T01:58:54Z",
+  "generated_at_utc": "2026-12-29T04:09:35Z",
   "scoreboards": {
     "adaptive/weekly/shallow": [
       {
@@ -890,7 +890,7 @@
           "sha256": "113af4bb1efad0153d2ed6ef973c9eccddc0bedadfd3953eeceaae352f8887fd"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -914,7 +914,7 @@
           "sha256": "c322cd6261271a48b40d70fa77711ab1d10bd9aad4f17d682b062165b38fb9a9"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -938,7 +938,7 @@
           "sha256": "968e1465a91164e0a62e6321cc73bb34ebbeca17e640496c2ea6050dc501fc19"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -962,7 +962,7 @@
           "sha256": "0c8399fb1b54ad3304af41f61211ecdbcd440652d0bc47b4edad52b0811b4bd2"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -986,7 +986,7 @@
           "sha256": "939014befd34cf02b9f49c1dbf6c4b2563e01bd681f92b1875a1f9b2cde05050"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1010,7 +1010,7 @@
           "sha256": "079d3e9c17b657a4770535214cd57ecf6e6a67e03766e54f7ed69257391a4489"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1034,7 +1034,7 @@
           "sha256": "7a7ae73d55733cb286ab133423ad105980a94a3be68beeabbe0d7d3e4dd21340"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1058,7 +1058,7 @@
           "sha256": "c94f10a0280e1ab610753d3bc3e7ae2da58490fda86c28af536020dd7630fcf0"
         },
         "model": "adaptive",
-        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-28)",
+        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-29)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
