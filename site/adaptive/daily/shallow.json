@@ -2,61 +2,61 @@
   "aggregates": {
     "adaptive/daily/shallow": {
       "counts": {
-        "difference": -64.39804915442522,
+        "difference": -64.54309052968492,
         "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
-        "observed": 145.0,
-        "pct_over_prediction": 44.412447692707055,
-        "predicted": 209.39804915442522,
-        "ratio": 0.6924610834987605
+        "observed": 147.0,
+        "pct_over_prediction": 43.90686430590811,
+        "predicted": 211.54309052968492,
+        "ratio": 0.6948938848908995
       },
       "empty_windows": {
         "count": 29,
-        "share": 0.29896907216494845
+        "share": 0.29591836734693877
       },
       "rejection_reference": 0.05,
       "skill": {
         "baseline_caveat": "This skill score is measured against a benchmark with a known, documented deficiency: the baseline's spatial consistency test is rejected on 46 percent of scored weekly windows against 5 percent expected (DECISIONS.md D13.4b), and its smoothing bandwidth sits at the feasibility boundary of the 0.1 degree grid (D13.4a). A positive score means the forecast beat a benchmark already known to be measurably deficient, not that the forecast is good in an absolute sense.",
         "information_gain": Infinity,
-        "windows": 2
+        "windows": 3
       },
       "tests": {
         "L": {
-          "applicable": 68,
+          "applicable": 69,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 2,
-          "rejection_rate": 0.029411764705882353
+          "rejection_rate": 0.028985507246376812
         },
         "M": {
-          "applicable": 68,
+          "applicable": 69,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 3,
-          "rejection_rate": 0.04411764705882353
+          "rejection_rate": 0.043478260869565216
         },
         "N": {
-          "applicable": 97,
+          "applicable": 98,
           "criterion": "none applied: the N test returns a two-sided (lower, upper) quantile pair and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial test only. The predicted-against-observed counts are the same question asked over the whole record, and are reported above instead.",
           "rejected": null,
           "rejection_rate": null
         },
         "S": {
-          "applicable": 68,
+          "applicable": 69,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 7,
-          "rejection_rate": 0.10294117647058823
+          "rejection_rate": 0.10144927536231885
         }
       },
       "windows_awaiting_score": 46,
       "windows_never_published": 0,
-      "windows_scored": 97,
+      "windows_scored": 98,
       "windows_scoring_failed": 2,
-      "windows_total": 145
+      "windows_total": 146
     }
   },
   "anchor_notes": {
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-29T04:09:31Z",
+  "generated_at_utc": "2026-12-30T02:30:09Z",
   "scoreboards": {
     "adaptive/daily/shallow": [
       {
@@ -1777,7 +1777,7 @@
           "sha256": "15753ab6aeb08119a88bbbfc0e04fde45f3484cec1a639a719a41b66ac03442e"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-19. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-29']",
+        "reason": "no snapshot for 2026-10-19. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-30']",
         "state": "SCORING_FAILED",
         "state_label": "scoring failed",
         "stratum": "shallow",
@@ -2179,7 +2179,7 @@
           "sha256": "724ebe7b371732c7276bc13cf12b661d621b0929ccfce298accf6ce88bd519c6"
         },
         "model": "adaptive",
-        "reason": "no snapshot for 2026-10-26. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-29']",
+        "reason": "no snapshot for 2026-10-26. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-30']",
         "state": "SCORING_FAILED",
         "state_label": "scoring failed",
         "stratum": "shallow",
@@ -6227,6 +6227,12 @@
         "window_start_utc": "2026-11-13T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 2.0,
+          "difference": -0.14504137525969174,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 2.1450413752596917
+        },
         "horizon": "daily",
         "manifest": {
           "ci_anchor": {
@@ -6243,10 +6249,47 @@
           "sha256": "957e855a40fe824dfb4f57fffbad400a0cb8f6e4f9f83c33ee6755dac9400ce7"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-15; the T+45 date 2026-12-30 has not arrived yet (now is 2026-12-29)",
-        "state": "PUBLISHED_NOT_YET_SCOREABLE",
-        "state_label": "published, not yet scoreable",
+        "n_events": 4,
+        "skill": {
+          "baseline_caveat": "This skill score is measured against a benchmark with a known, documented deficiency: the baseline's spatial consistency test is rejected on 46 percent of scored weekly windows against 5 percent expected (DECISIONS.md D13.4b), and its smoothing bandwidth sits at the feasibility boundary of the 0.1 degree grid (D13.4a). A positive score means the forecast beat a benchmark already known to be measurably deficient, not that the forecast is good in an absolute sense.",
+          "information_gain": -0.047351202502165846
+        },
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -24.197135368716697,
+            "quantile": 0.351,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -7.226876306222616,
+            "quantile": 0.174,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 2.0,
+            "quantile": [
+              0.6318314131618196,
+              0.6374843160504322
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -17.57894664771322,
+            "quantile": 0.093,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-15T00:00:00Z",
         "window_start_utc": "2026-11-14T00:00:00Z"
       },
@@ -6267,7 +6310,7 @@
           "sha256": "1189596367fc7738c377a6d8500177c27fbb88559cf805fce972d8e5ebb87097"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6291,7 +6334,7 @@
           "sha256": "0ca435aa572aa8a070139aafe74052d01d7b52ef5c109b1880d7e8a90f285436"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-17; the T+45 date 2027-01-01 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-17; the T+45 date 2027-01-01 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6315,7 +6358,7 @@
           "sha256": "d3aa8d86a02a1c2587ce98d8d950532d93e8214ede2f57589d575d12c5186497"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-18; the T+45 date 2027-01-02 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-18; the T+45 date 2027-01-02 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6339,7 +6382,7 @@
           "sha256": "7e342af9a3d331c81b0f09c261c99297ec92df5ccd15cb183aea65b575045f7b"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-19; the T+45 date 2027-01-03 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-19; the T+45 date 2027-01-03 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6363,7 +6406,7 @@
           "sha256": "3f2257f52c5f6b89b668b878869f7bc192d0d8c92404e1da514a7deb5165de4a"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-20; the T+45 date 2027-01-04 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-20; the T+45 date 2027-01-04 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6387,7 +6430,7 @@
           "sha256": "a47b99542fd6bb5a0e9672512c72b923cf0a78d7acba1f7ee461fc2f3575a293"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-21; the T+45 date 2027-01-05 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-21; the T+45 date 2027-01-05 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6411,7 +6454,7 @@
           "sha256": "2987073bc486fd39b1d63fbff782f755594d8dda5c40b4c5073b123b29e969ea"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-22; the T+45 date 2027-01-06 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-22; the T+45 date 2027-01-06 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6435,7 +6478,7 @@
           "sha256": "9d11ea72de64eee2a236c0b8e97009d9b5ab38dfd89defe4898059344971bd4f"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6459,7 +6502,7 @@
           "sha256": "cfd24380a90129986fa6c5f6cd78bbc9f5547995209f54646ea7aab232c8ddd2"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-24; the T+45 date 2027-01-08 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-24; the T+45 date 2027-01-08 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6483,7 +6526,7 @@
           "sha256": "ff4e73960af3f13be202d48103746cc2a576c58d0550573c2e2931bd5f641630"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-25; the T+45 date 2027-01-09 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-25; the T+45 date 2027-01-09 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6507,7 +6550,7 @@
           "sha256": "44ff355d99c1a8596e89386719e5b01e28b8fb46756aa2f2e5ee2c32a2585e93"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-26; the T+45 date 2027-01-10 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-26; the T+45 date 2027-01-10 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6531,7 +6574,7 @@
           "sha256": "2f47c69a14e4a1fbd92673a4eac10b6a3875511fc30a99ad52d52e67fc7ae8fc"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-27; the T+45 date 2027-01-11 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-27; the T+45 date 2027-01-11 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6555,7 +6598,7 @@
           "sha256": "83667228800d867cfd8aaab373c02fd2e5e7fe2084a71fe1749cdafc8e1e6418"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-28; the T+45 date 2027-01-12 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-28; the T+45 date 2027-01-12 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6579,7 +6622,7 @@
           "sha256": "16cf9feb987c30fc0658b725f1d519e7b44cc4bf25a699f6d8dedcda77bc86f8"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-29; the T+45 date 2027-01-13 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-29; the T+45 date 2027-01-13 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6603,7 +6646,7 @@
           "sha256": "6d0ad9d52622cc3190a0f1040ed6e404f15719db561a0341e1e3230b7e8ca6c1"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6627,7 +6670,7 @@
           "sha256": "fb51e944bc3104023e7ea7b2a97fbf915f6ae2172114da494fa734179bf7678e"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-01; the T+45 date 2027-01-15 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-01; the T+45 date 2027-01-15 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6651,7 +6694,7 @@
           "sha256": "c91fcc383d0015d84d614d7f8a1df0c2e47eaa9c5a4efb07a571bab9c5ba5d5c"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-02; the T+45 date 2027-01-16 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-02; the T+45 date 2027-01-16 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6675,7 +6718,7 @@
           "sha256": "9270c7344961b4d463849b35526e463e5cda39e5003f662444d5954e7b1a47d8"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-03; the T+45 date 2027-01-17 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-03; the T+45 date 2027-01-17 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6699,7 +6742,7 @@
           "sha256": "4df3cc7fe6118025b0f56211110ccc0ebe5a118fed9f814439fe92a2f42cd7ca"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-04; the T+45 date 2027-01-18 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-04; the T+45 date 2027-01-18 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6723,7 +6766,7 @@
           "sha256": "25b964168a7b11cfb09ffc1ca0b2689b01dbce3444d09ba238531ab6c03cd651"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-05; the T+45 date 2027-01-19 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-05; the T+45 date 2027-01-19 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6747,7 +6790,7 @@
           "sha256": "3c2d0cfdb109adfc002d1cfe478c85c177e7a5546a9787acbc535b18690001d2"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-06; the T+45 date 2027-01-20 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-06; the T+45 date 2027-01-20 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6771,7 +6814,7 @@
           "sha256": "1544a744222c1b20e28bbb401e646b4b4c3d8d65a15cae86389a7fa03868a852"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6795,7 +6838,7 @@
           "sha256": "e586a23c53c732a5efc3c28cebb520042e2af9674f1d3df4832cc7f80c435f2f"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-08; the T+45 date 2027-01-22 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-08; the T+45 date 2027-01-22 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6819,7 +6862,7 @@
           "sha256": "3aecce58cd7034c17a4d53c60ea5e65a233f509a28da2fb3b0440030e391e994"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-09; the T+45 date 2027-01-23 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-09; the T+45 date 2027-01-23 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6843,7 +6886,7 @@
           "sha256": "f263d026673983ab083cf5a860558440b08490d9c464ac03b3a29f5bb1bf9dc0"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-10; the T+45 date 2027-01-24 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-10; the T+45 date 2027-01-24 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6867,7 +6910,7 @@
           "sha256": "4a0e12945d0e33fc386ca7d8b044efe141a5fdb606b077f07c52a4ced8d8f2ea"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-11; the T+45 date 2027-01-25 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-11; the T+45 date 2027-01-25 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6891,7 +6934,7 @@
           "sha256": "8bd17eee698a10e1d36e8880211cb7938e71682d89c7a7af202c478b0aff8a58"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-12; the T+45 date 2027-01-26 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-12; the T+45 date 2027-01-26 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6915,7 +6958,7 @@
           "sha256": "09964908c9b7551609c06523213cd9979f1f7a608ba2dd119464d7ae96e6d98f"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-13; the T+45 date 2027-01-27 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-13; the T+45 date 2027-01-27 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6939,7 +6982,7 @@
           "sha256": "fae60dc0f53bbe3c99ab6d6d3a3d07bdf2531630abfdf1cde2b402c0e258ee7d"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6963,7 +7006,7 @@
           "sha256": "64e877da72f6d8221e9baa35189cc15f53ac141c4fb76bb893b3f75b5d680acf"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-15; the T+45 date 2027-01-29 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-15; the T+45 date 2027-01-29 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -6987,7 +7030,7 @@
           "sha256": "a82ba9c3538e0efa657f9ec1bc5e23edb81dbb9930f7804635f28b8f55ec77db"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-16; the T+45 date 2027-01-30 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-16; the T+45 date 2027-01-30 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7011,7 +7054,7 @@
           "sha256": "da23db43c6a4a93011f5c3eea193739a5302529b2a9e68e9b6c483ae5c684bc5"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-17; the T+45 date 2027-01-31 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-17; the T+45 date 2027-01-31 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7035,7 +7078,7 @@
           "sha256": "a4a4cfa1c0cb925ace5708060e077ed6224609f96bb091ba53ca8e8c17a2f34c"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-18; the T+45 date 2027-02-01 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-18; the T+45 date 2027-02-01 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7059,7 +7102,7 @@
           "sha256": "a2add8cff467b3b7ea93eb5e71b1e36c1faa41307b3ef8f0281a0eeeab81691e"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-19; the T+45 date 2027-02-02 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-19; the T+45 date 2027-02-02 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7083,7 +7126,7 @@
           "sha256": "bc8d2bada71034240925bb823817a2344e9557fe879526a44878d8a7ec0c4df3"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-20; the T+45 date 2027-02-03 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-20; the T+45 date 2027-02-03 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7107,7 +7150,7 @@
           "sha256": "f895f537f80be6095a854be117c2bb28e254c1eac032e971e3a58d2218d1874d"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7131,7 +7174,7 @@
           "sha256": "b8a470df9e7a2dc2e636f8c77c2f87736655ae4303d60ff81ef0f9154bda877e"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-22; the T+45 date 2027-02-05 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-22; the T+45 date 2027-02-05 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7155,7 +7198,7 @@
           "sha256": "53bfeccbc6ed9c02d9ba9b88f1e8236dd08cd9711b1566c58e095196f99a66e3"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-23; the T+45 date 2027-02-06 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-23; the T+45 date 2027-02-06 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7179,7 +7222,7 @@
           "sha256": "4bcf589c1d978773a859e053937d0957343a82922b166b21f19e04649b78dce7"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-24; the T+45 date 2027-02-07 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-24; the T+45 date 2027-02-07 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7203,7 +7246,7 @@
           "sha256": "483054b00c73f63b65c5020e2aca0151c8a1686af031c2e3a2447d8dab84edc0"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-25; the T+45 date 2027-02-08 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-25; the T+45 date 2027-02-08 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7227,7 +7270,7 @@
           "sha256": "d9a3d2abb7bec500e9b6a02fab32177f6724d965da1f04ee9e20d564f06d0f49"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-26; the T+45 date 2027-02-09 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-26; the T+45 date 2027-02-09 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7251,7 +7294,7 @@
           "sha256": "7a98978a1b131a4d2e8214c127b7f7577ca1523328e7c9974dbffe1b77cf6c0f"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-27; the T+45 date 2027-02-10 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-27; the T+45 date 2027-02-10 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7275,7 +7318,7 @@
           "sha256": "27c157af6f11c0269ef662303aac999d42fbb7753a58158a381864137ce73010"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7299,7 +7342,7 @@
           "sha256": "97a1dc4a6b2010dd4b3b741393fc6a9bed92ebdb75c49377f03d3e7b5c5029d5"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-29; the T+45 date 2027-02-12 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-29; the T+45 date 2027-02-12 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -7323,12 +7366,36 @@
           "sha256": "7ef81c42196976c739107399770e399f3101c35b1df3a3276cf87591ea698eae"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-30; the T+45 date 2027-02-13 has not arrived yet (now is 2026-12-29)",
+        "reason": "window closes 2026-12-30; the T+45 date 2027-02-13 has not arrived yet (now is 2026-12-30)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
         "window_end_utc": "2026-12-30T00:00:00Z",
         "window_start_utc": "2026-12-29T00:00:00Z"
+      },
+      {
+        "horizon": "daily",
+        "manifest": {
+          "ci_anchor": {
+            "present": true,
+            "repository": "jjxobi/ex-ante",
+            "run_attempt": "1",
+            "run_id": "52205871732",
+            "run_url": "https://github.com/jjxobi/ex-ante/actions/runs/52205871732",
+            "workflow": "forecast"
+          },
+          "commit_sha": "c5eb10c5a8a172a669393ab7fe2ed98dd6ff11ac",
+          "lead_hours": 46.0,
+          "published_at_utc": "2026-12-28T01:58:35Z",
+          "sha256": "08d16c8f1e65c5c1bc0f5052cb75a58b0a7bb1ec8f5b4f02778a1c4c7ea211d9"
+        },
+        "model": "adaptive",
+        "reason": "window closes 2026-12-31; the T+45 date 2027-02-14 has not arrived yet (now is 2026-12-30)",
+        "state": "PUBLISHED_NOT_YET_SCOREABLE",
+        "state_label": "published, not yet scoreable",
+        "stratum": "shallow",
+        "window_end_utc": "2026-12-31T00:00:00Z",
+        "window_start_utc": "2026-12-30T00:00:00Z"
       }
     ]
   }
