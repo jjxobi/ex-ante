@@ -2,47 +2,52 @@
   "aggregates": {
     "adaptive/weekly/shallow": {
       "counts": {
-        "difference": -45.527834008507654,
+        "difference": -55.57067638267006,
         "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
-        "observed": 151.0,
-        "pct_over_prediction": 30.150883449342817,
-        "predicted": 196.52783400850765,
-        "ratio": 0.7683390027768954
+        "observed": 156.0,
+        "pct_over_prediction": 35.622228450429525,
+        "predicted": 211.57067638267006,
+        "ratio": 0.7373422568155957
       },
       "empty_windows": {
         "count": 0,
         "share": 0.0
       },
       "rejection_reference": 0.05,
+      "skill": {
+        "baseline_caveat": "This skill score is measured against a benchmark with a known, documented deficiency: the baseline's spatial consistency test is rejected on 46 percent of scored weekly windows against 5 percent expected (DECISIONS.md D13.4b), and its smoothing bandwidth sits at the feasibility boundary of the 0.1 degree grid (D13.4a). A positive score means the forecast beat a benchmark already known to be measurably deficient, not that the forecast is good in an absolute sense.",
+        "information_gain": -0.013827824328788197,
+        "windows": 1
+      },
       "tests": {
         "L": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 1,
-          "rejection_rate": 0.07692307692307693
+          "rejection_rate": 0.07142857142857142
         },
         "M": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 0,
           "rejection_rate": 0.0
         },
         "N": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "none applied: the N test returns a two-sided (lower, upper) quantile pair and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial test only. The predicted-against-observed counts are the same question asked over the whole record, and are reported above instead.",
           "rejected": null,
           "rejection_rate": null
         },
         "S": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 9,
-          "rejection_rate": 0.6923076923076923
+          "rejection_rate": 0.6428571428571429
         }
       },
-      "windows_awaiting_score": 8,
+      "windows_awaiting_score": 7,
       "windows_never_published": 0,
-      "windows_scored": 13,
+      "windows_scored": 14,
       "windows_scoring_failed": 0,
       "windows_total": 21
     }
@@ -51,7 +56,7 @@
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-30T02:30:13Z",
+  "generated_at_utc": "2026-12-31T02:15:49Z",
   "scoreboards": {
     "adaptive/weekly/shallow": [
       {
@@ -874,6 +879,12 @@
         "window_start_utc": "2026-11-02T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 5.0,
+          "difference": -10.042842374162412,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.042842374162412
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -890,10 +901,47 @@
           "sha256": "113af4bb1efad0153d2ed6ef973c9eccddc0bedadfd3953eeceaae352f8887fd"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-30)",
-        "state": "PUBLISHED_NOT_YET_SCOREABLE",
-        "state_label": "published, not yet scoreable",
+        "n_events": 24,
+        "skill": {
+          "baseline_caveat": "This skill score is measured against a benchmark with a known, documented deficiency: the baseline's spatial consistency test is rejected on 46 percent of scored weekly windows against 5 percent expected (DECISIONS.md D13.4b), and its smoothing bandwidth sits at the feasibility boundary of the 0.1 degree grid (D13.4a). A positive score means the forecast beat a benchmark already known to be measurably deficient, not that the forecast is good in an absolute sense.",
+          "information_gain": -0.013827824328788197
+        },
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -54.09036625369165,
+            "quantile": 0.996,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -9.891773336430338,
+            "quantile": 0.586,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 5.0,
+            "quantile": [
+              0.9991705734760816,
+              0.0027106692887772866
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -36.615882860305675,
+            "quantile": 0.077,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-16T00:00:00Z",
         "window_start_utc": "2026-11-09T00:00:00Z"
       },
@@ -914,7 +962,7 @@
           "sha256": "c322cd6261271a48b40d70fa77711ab1d10bd9aad4f17d682b062165b38fb9a9"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -938,7 +986,7 @@
           "sha256": "968e1465a91164e0a62e6321cc73bb34ebbeca17e640496c2ea6050dc501fc19"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -962,7 +1010,7 @@
           "sha256": "0c8399fb1b54ad3304af41f61211ecdbcd440652d0bc47b4edad52b0811b4bd2"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -986,7 +1034,7 @@
           "sha256": "939014befd34cf02b9f49c1dbf6c4b2563e01bd681f92b1875a1f9b2cde05050"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1010,7 +1058,7 @@
           "sha256": "079d3e9c17b657a4770535214cd57ecf6e6a67e03766e54f7ed69257391a4489"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1034,7 +1082,7 @@
           "sha256": "7a7ae73d55733cb286ab133423ad105980a94a3be68beeabbe0d7d3e4dd21340"
         },
         "model": "adaptive",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1058,7 +1106,7 @@
           "sha256": "c94f10a0280e1ab610753d3bc3e7ae2da58490fda86c28af536020dd7630fcf0"
         },
         "model": "adaptive",
-        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",

@@ -2,12 +2,12 @@
   "aggregates": {
     "baseline/weekly/shallow": {
       "counts": {
-        "difference": -45.52783400850768,
+        "difference": -55.57067638267009,
         "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
-        "observed": 151.0,
-        "pct_over_prediction": 30.150883449342835,
-        "predicted": 196.52783400850768,
-        "ratio": 0.7683390027768953
+        "observed": 156.0,
+        "pct_over_prediction": 35.622228450429546,
+        "predicted": 211.5706763826701,
+        "ratio": 0.7373422568155956
       },
       "empty_windows": {
         "count": 0,
@@ -16,33 +16,33 @@
       "rejection_reference": 0.05,
       "tests": {
         "L": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 1,
-          "rejection_rate": 0.07692307692307693
+          "rejection_rate": 0.07142857142857142
         },
         "M": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 0,
           "rejection_rate": 0.0
         },
         "N": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "none applied: the N test returns a two-sided (lower, upper) quantile pair and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial test only. The predicted-against-observed counts are the same question asked over the whole record, and are reported above instead.",
           "rejected": null,
           "rejection_rate": null
         },
         "S": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 8,
-          "rejection_rate": 0.6153846153846154
+          "rejection_rate": 0.5714285714285714
         }
       },
-      "windows_awaiting_score": 8,
+      "windows_awaiting_score": 7,
       "windows_never_published": 0,
-      "windows_scored": 13,
+      "windows_scored": 14,
       "windows_scoring_failed": 0,
       "windows_total": 21
     }
@@ -51,7 +51,7 @@
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-30T02:30:06Z",
+  "generated_at_utc": "2026-12-31T02:15:38Z",
   "scoreboards": {
     "baseline/weekly/shallow": [
       {
@@ -874,6 +874,12 @@
         "window_start_utc": "2026-11-02T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 5.0,
+          "difference": -10.042842374162412,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 15.042842374162412
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -890,10 +896,43 @@
           "sha256": "2c58435b72f7a61b934f0525b9e30639ee2b2ee1ae3ab364ae1cd7095f5ba1ec"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-30)",
-        "state": "PUBLISHED_NOT_YET_SCOREABLE",
-        "state_label": "published, not yet scoreable",
+        "n_events": 24,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "shallow",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -54.021227132047706,
+            "quantile": 0.995,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -9.891773336430331,
+            "quantile": 0.587,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 5.0,
+            "quantile": [
+              0.9991705734760816,
+              0.0027106692887772866
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -36.54674373866173,
+            "quantile": 0.081,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-16T00:00:00Z",
         "window_start_utc": "2026-11-09T00:00:00Z"
       },
@@ -914,7 +953,7 @@
           "sha256": "f5cfe132bde989234b0eb33c6ae2e590d0ffd300a6ecebc558036cbb67dbc126"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -938,7 +977,7 @@
           "sha256": "ff167e77cc9b4bc1c55d547f7c50c39f53a698fd399951e34d1da1045d4e0f74"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -962,7 +1001,7 @@
           "sha256": "4719c877b0a417846d1e5a3f57cda9e618f852cf1272b607c13b15c5bb2a33f9"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -986,7 +1025,7 @@
           "sha256": "17cb06780d169ed9c342c48da7e3e0415a14e99bd675ab0442cea5e7a36c6c53"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1010,7 +1049,7 @@
           "sha256": "9213dfd5afbfbd60e3ee9bbc622055a8f204ee14c2e2bb60bfa65c6652cf4406"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1034,7 +1073,7 @@
           "sha256": "6a13df467add1ceb9e80e9f8ccdf672090715f5f94691b7ab92a7e75b7e55de6"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",
@@ -1058,7 +1097,7 @@
           "sha256": "181ce2b35aefca5e8c7043145ab72f51bfdfe188aa3ee22efbb6275e112cd7f9"
         },
         "model": "baseline",
-        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "shallow",

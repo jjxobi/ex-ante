@@ -2,12 +2,12 @@
   "aggregates": {
     "baseline/weekly/deep": {
       "counts": {
-        "difference": 1.0805931639489046,
+        "difference": -1.1463427011804868,
         "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
-        "observed": 108.0,
-        "pct_over_prediction": -1.0005492258786153,
-        "predicted": 106.9194068360511,
-        "ratio": 1.010106613905985
+        "observed": 114.0,
+        "pct_over_prediction": 1.0055637729653393,
+        "predicted": 115.14634270118049,
+        "ratio": 0.9900444714587645
       },
       "empty_windows": {
         "count": 0,
@@ -16,33 +16,33 @@
       "rejection_reference": 0.05,
       "tests": {
         "L": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 0,
           "rejection_rate": 0.0
         },
         "M": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 1,
-          "rejection_rate": 0.07692307692307693
+          "rejection_rate": 0.07142857142857142
         },
         "N": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "none applied: the N test returns a two-sided (lower, upper) quantile pair and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial test only. The predicted-against-observed counts are the same question asked over the whole record, and are reported above instead.",
           "rejected": null,
           "rejection_rate": null
         },
         "S": {
-          "applicable": 13,
+          "applicable": 14,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 0,
           "rejection_rate": 0.0
         }
       },
-      "windows_awaiting_score": 8,
+      "windows_awaiting_score": 7,
       "windows_never_published": 0,
-      "windows_scored": 13,
+      "windows_scored": 14,
       "windows_scoring_failed": 0,
       "windows_total": 21
     }
@@ -51,7 +51,7 @@
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-30T02:30:07Z",
+  "generated_at_utc": "2026-12-31T02:15:40Z",
   "scoreboards": {
     "baseline/weekly/deep": [
       {
@@ -874,6 +874,12 @@
         "window_start_utc": "2026-11-02T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 6.0,
+          "difference": -2.226935865129393,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 8.226935865129393
+        },
         "horizon": "weekly",
         "manifest": {
           "ci_anchor": {
@@ -890,10 +896,43 @@
           "sha256": "5ab7341984fe3f3f35c822984ba16cdeca496a928d30b4768b76d4762813efad"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-30)",
-        "state": "PUBLISHED_NOT_YET_SCOREABLE",
-        "state_label": "published, not yet scoreable",
+        "n_events": 24,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "deep",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -49.885067847724656,
+            "quantile": 0.799,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -10.343405334572783,
+            "quantile": 0.681,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 6.0,
+            "quantile": [
+              0.8286792246585416,
+              0.2864494020966429
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -35.15124199284188,
+            "quantile": 0.668,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-16T00:00:00Z",
         "window_start_utc": "2026-11-09T00:00:00Z"
       },
@@ -914,7 +953,7 @@
           "sha256": "d7dc5d44a2c99ed4741ad8386684efdb9197f52ff8bdc1f78d0f521e16e594e1"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -938,7 +977,7 @@
           "sha256": "95e25d0996850e27d6b1df221d94ba94c6a51bea8a5d3aacd53833544a2550fe"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -962,7 +1001,7 @@
           "sha256": "c2ed25efdf1dfb8b17450f6477518c1a3a3fa50043f8e8f0188c06935107d42d"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -986,7 +1025,7 @@
           "sha256": "bc27be164fd80776371ccf9ee063359718c734ba0f9d4bd5d58235ea404a7bf0"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -1010,7 +1049,7 @@
           "sha256": "9772b3c6411ea46d726d132f167e7dae5dfa3a5a410cee52ab56f649add5254c"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -1034,7 +1073,7 @@
           "sha256": "9c444989fc7e29280a08e9a11cf232cf2741eff67cfabb1f9e21acd73f5f92bd"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -1058,7 +1097,7 @@
           "sha256": "f61b984c5de458cf47d8c1d80e1840e2d63c4105a7414be959923eee47730410"
         },
         "model": "baseline",
-        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2027-01-04; the T+45 date 2027-02-18 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",

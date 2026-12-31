@@ -4425,6 +4425,55 @@
         }
       },
       "window_end_utc": "2026-11-15T00:00:00Z"
+    },
+    "2026-11-15": {
+      "accounting": {
+        "n_above_mmax": 0,
+        "n_below_mmin": 0,
+        "n_out_of_region": 0
+      },
+      "catalogue_sha256": "dcc85d9eeea006ff674b8fb85beccf8f8ffa4f7ee1f22c258d8785a7a8d11a9e",
+      "expected_count": 2.144454665297621,
+      "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+      "n_events": 1,
+      "n_events_used": 0,
+      "observed_count": 0.0,
+      "provenance": "scored",
+      "target_snapshot_date": "2026-12-31",
+      "tests": {
+        "L": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "L",
+          "observed_statistic": -2.144454665297621,
+          "quantile": 1.0
+        },
+        "M": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "M",
+          "observed_statistic": 0.0,
+          "quantile": 1.0
+        },
+        "N": {
+          "applicable": true,
+          "conditions_on_observations": false,
+          "name": "N",
+          "observed_statistic": 0.0,
+          "quantile": [
+            1.0,
+            0.11713189571785877
+          ]
+        },
+        "S": {
+          "applicable": false,
+          "conditions_on_observations": true,
+          "name": "S",
+          "observed_statistic": 0.0,
+          "quantile": 1.0
+        }
+      },
+      "window_end_utc": "2026-11-16T00:00:00Z"
     }
   }
 }

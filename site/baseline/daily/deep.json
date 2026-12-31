@@ -2,56 +2,56 @@
   "aggregates": {
     "baseline/daily/deep": {
       "counts": {
-        "difference": 0.8464150847612615,
+        "difference": 0.6724105349131122,
         "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
-        "observed": 116.0,
-        "pct_over_prediction": -0.7296681765183288,
-        "predicted": 115.15358491523874,
-        "ratio": 1.0073503146722205
+        "observed": 117.0,
+        "pct_over_prediction": -0.5747098589000958,
+        "predicted": 116.32758946508689,
+        "ratio": 1.0057803186501593
       },
       "empty_windows": {
         "count": 28,
-        "share": 0.2857142857142857
+        "share": 0.2828282828282828
       },
       "rejection_reference": 0.05,
       "tests": {
         "L": {
-          "applicable": 70,
+          "applicable": 71,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 1,
-          "rejection_rate": 0.014285714285714285
+          "rejection_rate": 0.014084507042253521
         },
         "M": {
-          "applicable": 70,
+          "applicable": 71,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 1,
-          "rejection_rate": 0.014285714285714285
+          "rejection_rate": 0.014084507042253521
         },
         "N": {
-          "applicable": 98,
+          "applicable": 99,
           "criterion": "none applied: the N test returns a two-sided (lower, upper) quantile pair and DECISIONS.md D13.4b defines the 0.05 rejection rule for the spatial test only. The predicted-against-observed counts are the same question asked over the whole record, and are reported above instead.",
           "rejected": null,
           "rejection_rate": null
         },
         "S": {
-          "applicable": 70,
+          "applicable": 71,
           "criterion": "quantile strictly below 0.05, per D13.4b",
           "rejected": 3,
-          "rejection_rate": 0.04285714285714286
+          "rejection_rate": 0.04225352112676056
         }
       },
       "windows_awaiting_score": 46,
       "windows_never_published": 0,
-      "windows_scored": 98,
+      "windows_scored": 99,
       "windows_scoring_failed": 2,
-      "windows_total": 146
+      "windows_total": 147
     }
   },
   "anchor_notes": {
     "absent": "no GITHUB_RUN_ID in the environment: this forecast was not published by a GitHub Actions run, so it carries no server-side CI timestamp. Provenance for this forecast rests on the commit alone, which is weaker than a CI-published forecast.",
     "present": "server-side timestamped by GitHub Actions; the run start time is retrievable through the Actions API independently of this repository."
   },
-  "generated_at_utc": "2026-12-30T02:30:04Z",
+  "generated_at_utc": "2026-12-31T02:15:35Z",
   "scoreboards": {
     "baseline/daily/deep": [
       {
@@ -1772,7 +1772,7 @@
           "sha256": "4f4806d9ce9f448f37788a0cba0b4b66aa9b2e4cbdf17e0990ad7f18bd8a9f8f"
         },
         "model": "baseline",
-        "reason": "no snapshot for 2026-10-19. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-30']",
+        "reason": "no snapshot for 2026-10-19. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-31']",
         "state": "SCORING_FAILED",
         "state_label": "scoring failed",
         "stratum": "deep",
@@ -2174,7 +2174,7 @@
           "sha256": "011718b42795d1bcc1a712e46eaabacb8c69d19a1c54de8c3402670c726458d3"
         },
         "model": "baseline",
-        "reason": "no snapshot for 2026-10-26. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-30']",
+        "reason": "no snapshot for 2026-10-26. Refusing to substitute a nearby date, because that would make a frozen evaluation catalogue mean something different for this window than for every other one. Available: ['2026-12-31']",
         "state": "SCORING_FAILED",
         "state_label": "scoring failed",
         "stratum": "deep",
@@ -6277,6 +6277,12 @@
         "window_start_utc": "2026-11-14T00:00:00Z"
       },
       {
+        "counts": {
+          "actual": 1.0,
+          "difference": -0.17400454984815372,
+          "mask_id": "14b2e0b854b5ae89771ad3346204e801f1f32580fd9a09481b9b6f6fe9cd4e44",
+          "predicted": 1.1740045498481537
+        },
         "horizon": "daily",
         "manifest": {
           "ci_anchor": {
@@ -6293,10 +6299,43 @@
           "sha256": "e7b2e2b791b5087b84fa7e6bdb60a0f625bd36678c487bd4d6835d66eace67f0"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-16; the T+45 date 2026-12-31 has not arrived yet (now is 2026-12-30)",
-        "state": "PUBLISHED_NOT_YET_SCOREABLE",
-        "state_label": "published, not yet scoreable",
+        "n_events": 1,
+        "state": "SCORED",
+        "state_label": "scored",
         "stratum": "deep",
+        "tests": {
+          "L": {
+            "label": null,
+            "name": "L",
+            "observed_statistic": -11.237065539955712,
+            "quantile": 0.425,
+            "status": "APPLICABLE"
+          },
+          "M": {
+            "label": null,
+            "name": "M",
+            "observed_statistic": -3.921072131977725,
+            "quantile": 0.279,
+            "status": "APPLICABLE"
+          },
+          "N": {
+            "label": null,
+            "name": "N",
+            "observed_statistic": 1.0,
+            "quantile": [
+              0.6908734533533667,
+              0.6720425188886281
+            ],
+            "status": "APPLICABLE"
+          },
+          "S": {
+            "label": null,
+            "name": "S",
+            "observed_statistic": -8.302409455037731,
+            "quantile": 0.324,
+            "status": "APPLICABLE"
+          }
+        },
         "window_end_utc": "2026-11-16T00:00:00Z",
         "window_start_utc": "2026-11-15T00:00:00Z"
       },
@@ -6317,7 +6356,7 @@
           "sha256": "4b5346d50f50b314de1592db0e413f044b563eb95d073043849bd9bda219db7c"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-17; the T+45 date 2027-01-01 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-17; the T+45 date 2027-01-01 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6341,7 +6380,7 @@
           "sha256": "6945519663cfe77758d083acd5e813e9cc7dcdcb36db03b00363d70493d1b049"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-18; the T+45 date 2027-01-02 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-18; the T+45 date 2027-01-02 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6365,7 +6404,7 @@
           "sha256": "972ab2cc8f2d892eee802b3bc4f64701ad2f5c47619889e37f39ec0281952bc0"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-19; the T+45 date 2027-01-03 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-19; the T+45 date 2027-01-03 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6389,7 +6428,7 @@
           "sha256": "4a4ed2af9a89b45b1c658f9566a445b9226d8514764b83a0a5b1f5192e197102"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-20; the T+45 date 2027-01-04 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-20; the T+45 date 2027-01-04 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6413,7 +6452,7 @@
           "sha256": "bd14659e4e54df7f274750f56731daf01c609e0f15f2161ece764846ed5382ec"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-21; the T+45 date 2027-01-05 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-21; the T+45 date 2027-01-05 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6437,7 +6476,7 @@
           "sha256": "046d40b5edae1a7d7a930ec210f9bd8fd3a165fff5bc879763363aff542ce203"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-22; the T+45 date 2027-01-06 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-22; the T+45 date 2027-01-06 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6461,7 +6500,7 @@
           "sha256": "98b1dcf55394da84c2e443ecf34ab525993eb626f5f34c9714adb20484250d40"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-23; the T+45 date 2027-01-07 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6485,7 +6524,7 @@
           "sha256": "010fb11b4d22446519254451f62d295cbfc2e077719f87349db91a97285ddc78"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-24; the T+45 date 2027-01-08 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-24; the T+45 date 2027-01-08 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6509,7 +6548,7 @@
           "sha256": "4e777ce3bebfc7b87abd44419bbe3e29bb31ee5ac073b1045038ce38fd0458ca"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-25; the T+45 date 2027-01-09 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-25; the T+45 date 2027-01-09 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6533,7 +6572,7 @@
           "sha256": "bb9b8235effc8aa9078d5a902f6d3ea5f312874cbc4efdea2c8b80dca3e51ee6"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-26; the T+45 date 2027-01-10 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-26; the T+45 date 2027-01-10 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6557,7 +6596,7 @@
           "sha256": "fee7c8b461678a295810fe293fda36d10bba2c641cf86ecf60d199cc18eedcc4"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-27; the T+45 date 2027-01-11 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-27; the T+45 date 2027-01-11 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6581,7 +6620,7 @@
           "sha256": "63368f2fca2994880fdc5687315b9242ce1a5b096aa4dfc18b16b3f4578ed7e7"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-28; the T+45 date 2027-01-12 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-28; the T+45 date 2027-01-12 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6605,7 +6644,7 @@
           "sha256": "412e6bd56b620215e583d61c757f7cf014d5f1e8975118df654d52d9f8ebb008"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-29; the T+45 date 2027-01-13 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-29; the T+45 date 2027-01-13 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6629,7 +6668,7 @@
           "sha256": "e1c45155f46b19105947c412106aa15e8b9c5c31f80da65ad55f1d80b5bdfad7"
         },
         "model": "baseline",
-        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-11-30; the T+45 date 2027-01-14 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6653,7 +6692,7 @@
           "sha256": "796549d458fe985c9b70fcddbab05da18e38776d8814e0d37fb38e3573cf77ce"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-01; the T+45 date 2027-01-15 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-01; the T+45 date 2027-01-15 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6677,7 +6716,7 @@
           "sha256": "bb8bfafc71dc3a2b560d8563f9f8ad0a6d4a200e1f8ff1da6960bf747b7d3396"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-02; the T+45 date 2027-01-16 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-02; the T+45 date 2027-01-16 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6701,7 +6740,7 @@
           "sha256": "dc69ca1b08142a1b8d6ec6b484e349ec3c0a7c7a277a62de2dbce604fb42289d"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-03; the T+45 date 2027-01-17 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-03; the T+45 date 2027-01-17 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6725,7 +6764,7 @@
           "sha256": "446a8ba072e677d1f4304ed1e80df8e6f64b9ad8c831cf720c12f8e77be7c933"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-04; the T+45 date 2027-01-18 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-04; the T+45 date 2027-01-18 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6749,7 +6788,7 @@
           "sha256": "15acfe0110c66d96245f4a65d55c93f6acfdaffc1caf9585cd253d9ef5f9f411"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-05; the T+45 date 2027-01-19 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-05; the T+45 date 2027-01-19 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6773,7 +6812,7 @@
           "sha256": "35305c0d669ceb00715f1186ea6f41651dbd38cb0214cbdc2294a1f744f8f39f"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-06; the T+45 date 2027-01-20 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-06; the T+45 date 2027-01-20 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6797,7 +6836,7 @@
           "sha256": "57557d3392f36e29582ca69ebeb6e366d1315d42a7ed296e48b20ce1ef8e02f3"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-07; the T+45 date 2027-01-21 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6821,7 +6860,7 @@
           "sha256": "36da19da6a9e68c1c23ca17b38642cfa87bfc801a6b5f10ac6567a8a2605e218"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-08; the T+45 date 2027-01-22 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-08; the T+45 date 2027-01-22 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6845,7 +6884,7 @@
           "sha256": "3f9e3d282a978fd658e8343a390a4530b09cafe97fc090018f14ad1ac228ec9f"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-09; the T+45 date 2027-01-23 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-09; the T+45 date 2027-01-23 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6869,7 +6908,7 @@
           "sha256": "6e288e3e653bf54e7ddc700d369e23a7e900a967d16662b624c93e383df03e10"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-10; the T+45 date 2027-01-24 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-10; the T+45 date 2027-01-24 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6893,7 +6932,7 @@
           "sha256": "2087701608fcac1a483541718c8ace859430f76ff97ac1af98ff7e4009d2657a"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-11; the T+45 date 2027-01-25 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-11; the T+45 date 2027-01-25 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6917,7 +6956,7 @@
           "sha256": "e2eb6259cb09ddb4ca1cbe597cc263c6b7a335848a01cb0ba41529a13d9e9bf7"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-12; the T+45 date 2027-01-26 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-12; the T+45 date 2027-01-26 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6941,7 +6980,7 @@
           "sha256": "57413fa9abb06f04918103a9bc7c9dd3ad1d713570738772d9e76336dc5f39bd"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-13; the T+45 date 2027-01-27 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-13; the T+45 date 2027-01-27 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6965,7 +7004,7 @@
           "sha256": "4f600a30048169b8280943d732df7fe4de94a0b4d2c752116cbcc62a298e1c03"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-14; the T+45 date 2027-01-28 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -6989,7 +7028,7 @@
           "sha256": "44570f540322606f3922d261005bd9600a61e3fafcf3750ba2e33935c6c5b780"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-15; the T+45 date 2027-01-29 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-15; the T+45 date 2027-01-29 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7013,7 +7052,7 @@
           "sha256": "c1dedd9c32eda48e18609069e0b15c642d4056743cea652f7a9ad3a187552283"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-16; the T+45 date 2027-01-30 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-16; the T+45 date 2027-01-30 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7037,7 +7076,7 @@
           "sha256": "a7793ed84dcb2374385b286056207f4aca5a42c95a2c59d5529b9d80200612ee"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-17; the T+45 date 2027-01-31 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-17; the T+45 date 2027-01-31 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7061,7 +7100,7 @@
           "sha256": "0b31a831cb08073596b0f043f8ceec8281877173f0d16b970b7a99c3dff8536c"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-18; the T+45 date 2027-02-01 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-18; the T+45 date 2027-02-01 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7085,7 +7124,7 @@
           "sha256": "d014225f49ec443d6bbb55fce5a75c62a7f99e0001e668d38179fc823aa0ebc7"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-19; the T+45 date 2027-02-02 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-19; the T+45 date 2027-02-02 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7109,7 +7148,7 @@
           "sha256": "8be23424fc74df02d8bc8b2111d63b4f62e6b1b277fa3565fd85d6c6a4b1efea"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-20; the T+45 date 2027-02-03 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-20; the T+45 date 2027-02-03 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7133,7 +7172,7 @@
           "sha256": "5c50c37c0b749bb76a428bafa2ea6bca58ea1e0d85e1cbb1bb933cbe1888d600"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-21; the T+45 date 2027-02-04 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7157,7 +7196,7 @@
           "sha256": "1ffe61a7c25bed8512d959ae4f3a37ff7a4e4da68cc5794c1e332a60ca696882"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-22; the T+45 date 2027-02-05 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-22; the T+45 date 2027-02-05 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7181,7 +7220,7 @@
           "sha256": "eccdf890b9e9d35669b9410b8bb5b4a4061dce5b01eb7c2e520f5b546ed208e0"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-23; the T+45 date 2027-02-06 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-23; the T+45 date 2027-02-06 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7205,7 +7244,7 @@
           "sha256": "4791d44b19fdaa64b7e095ff568f87b51a00a7929f0ae43f544f699f96f6e07e"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-24; the T+45 date 2027-02-07 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-24; the T+45 date 2027-02-07 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7229,7 +7268,7 @@
           "sha256": "32151455be222e88bf799ce23ea221002ec37511041f4b4f52be60058d49488f"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-25; the T+45 date 2027-02-08 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-25; the T+45 date 2027-02-08 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7253,7 +7292,7 @@
           "sha256": "9156f2deea6d4baf34df25c2d9c20eb6026ef70eee1332e1f87c25c9baae139c"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-26; the T+45 date 2027-02-09 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-26; the T+45 date 2027-02-09 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7277,7 +7316,7 @@
           "sha256": "085580aada032c20090bea5fa428b2013fae68558499a9101ab1d14434856be7"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-27; the T+45 date 2027-02-10 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-27; the T+45 date 2027-02-10 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7301,7 +7340,7 @@
           "sha256": "d5a401a0ce209a05e29f2bb45737c85e6060ac877d484c93adf91d5cdd44c94e"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-28; the T+45 date 2027-02-11 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7325,7 +7364,7 @@
           "sha256": "404cb11cdde897cc9ce669953616eef9d5bd354e7e382025edc68a55c810fe85"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-29; the T+45 date 2027-02-12 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-29; the T+45 date 2027-02-12 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7349,7 +7388,7 @@
           "sha256": "22512c105d1b58e6b23259bf6e2f9a2e0ca44ccde0a65fa6e3f79f783970e97f"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-30; the T+45 date 2027-02-13 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-30; the T+45 date 2027-02-13 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
@@ -7373,12 +7412,36 @@
           "sha256": "9c7d41c9f4fab200a8306d2b1b7ba29e3efddd89c6164238227fca413fd8a105"
         },
         "model": "baseline",
-        "reason": "window closes 2026-12-31; the T+45 date 2027-02-14 has not arrived yet (now is 2026-12-30)",
+        "reason": "window closes 2026-12-31; the T+45 date 2027-02-14 has not arrived yet (now is 2026-12-31)",
         "state": "PUBLISHED_NOT_YET_SCOREABLE",
         "state_label": "published, not yet scoreable",
         "stratum": "deep",
         "window_end_utc": "2026-12-31T00:00:00Z",
         "window_start_utc": "2026-12-30T00:00:00Z"
+      },
+      {
+        "horizon": "daily",
+        "manifest": {
+          "ci_anchor": {
+            "present": true,
+            "repository": "jjxobi/ex-ante",
+            "run_attempt": "1",
+            "run_id": "52446343507",
+            "run_url": "https://github.com/jjxobi/ex-ante/actions/runs/52446343507",
+            "workflow": "forecast"
+          },
+          "commit_sha": "7b2baa4aba78548fe47ba8857862cb01772e2b31",
+          "lead_hours": 43.8,
+          "published_at_utc": "2026-12-29T04:09:19Z",
+          "sha256": "20efff0b79267ca9ee109d780be16bd4d94282be4d50b8d9c84e1f9373a6098e"
+        },
+        "model": "baseline",
+        "reason": "window closes 2027-01-01; the T+45 date 2027-02-15 has not arrived yet (now is 2026-12-31)",
+        "state": "PUBLISHED_NOT_YET_SCOREABLE",
+        "state_label": "published, not yet scoreable",
+        "stratum": "deep",
+        "window_end_utc": "2027-01-01T00:00:00Z",
+        "window_start_utc": "2026-12-31T00:00:00Z"
       }
     ]
   }
