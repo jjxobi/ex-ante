@@ -221,3 +221,7 @@ bounds to make it pass.
 GeoNet, which is New Zealand's geological hazard monitoring programme, funded by
 the Earthquake Commission and operated by GNS Science. Catalogue data is used
 under GeoNet's terms. This project is not affiliated with or endorsed by GeoNet.
+
+---
+
+Built by [Jesse O'Brien](https://jesse-obrien.com).
